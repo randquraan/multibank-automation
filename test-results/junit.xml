@@ -1,0 +1,964 @@
+<testsuites id="" name="" tests="34" failures="18" skipped="0" errors="0" time="87.398024">
+<testsuite name="content.spec.ts" timestamp="2025-12-09T11:26:17.911Z" hostname="chromium" tests="13" failures="3" skipped="0" time="102.011" errors="0">
+<testcase name="Content Validation › Download Section › should display download section" classname="content.spec.ts" time="7.289">
+</testcase>
+<testcase name="Content Validation › Download Section › should display App Store button with correct link" classname="content.spec.ts" time="7.626">
+</testcase>
+<testcase name="Content Validation › Download Section › should display Google Play button with correct link" classname="content.spec.ts" time="7.571">
+</testcase>
+<testcase name="Content Validation › Download Section › should verify download links are not broken" classname="content.spec.ts" time="7.707">
+</testcase>
+<testcase name="Content Validation › Marketing Banners › should display marketing banners at page bottom" classname="content.spec.ts" time="7.621">
+</testcase>
+<testcase name="Content Validation › Marketing Banners › should display minimum number of marketing banners" classname="content.spec.ts" time="4.447">
+</testcase>
+<testcase name="Content Validation › Marketing Banners › should verify marketing banners are positioned at bottom of page" classname="content.spec.ts" time="4.697">
+</testcase>
+<testcase name="Content Validation › Page Content Sections › should display all major content sections on homepage" classname="content.spec.ts" time="3.828">
+</testcase>
+<testcase name="Content Validation › Page Content Sections › should maintain content layout consistency across browsers" classname="content.spec.ts" time="12.924">
+</testcase>
+<testcase name="Content Validation › Investment Opportunities Section › should display MBG token information" classname="content.spec.ts" time="8.571">
+<failure message="content.spec.ts:186:9 should display MBG token information" type="FAILURE">
+<![CDATA[  [chromium] › content.spec.ts:186:9 › Content Validation › Investment Opportunities Section › should display MBG token information › Verify MBG section is visible 
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+      187 |       await test.step('Verify MBG section is visible', async () => {
+      188 |         const isVisible = await homePage.isMBGSectionVisible();
+    > 189 |         expect(isVisible).toBeTruthy();
+          |                           ^
+      190 |       });
+      191 |     });
+      192 |
+        at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:189:27
+        at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:187:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/content-Content-Validation-0aa27-splay-MBG-token-information-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/content-Content-Validation-0aa27-splay-MBG-token-information-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/content-Content-Validation-0aa27-splay-MBG-token-information-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/content-Content-Validation-0aa27-splay-MBG-token-information-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/content-Content-Validation-0aa27-splay-MBG-token-information-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|content-Content-Validation-0aa27-splay-MBG-token-information-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|content-Content-Validation-0aa27-splay-MBG-token-information-chromium/video.webm]]
+
+[[ATTACHMENT|content-Content-Validation-0aa27-splay-MBG-token-information-chromium/error-context.md]]
+
+[[ATTACHMENT|content-Content-Validation-0aa27-splay-MBG-token-information-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Content Validation › Investment Opportunities Section › should display RWA (Real World Assets) information" classname="content.spec.ts" time="9.406">
+<failure message="content.spec.ts:193:9 should display RWA (Real World Assets) information" type="FAILURE">
+<![CDATA[  [chromium] › content.spec.ts:193:9 › Content Validation › Investment Opportunities Section › should display RWA (Real World Assets) information › Verify RWA section is visible 
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+      194 |       await test.step('Verify RWA section is visible', async () => {
+      195 |         const isVisible = await homePage.isRWASectionVisible();
+    > 196 |         expect(isVisible).toBeTruthy();
+          |                           ^
+      197 |       });
+      198 |     });
+      199 |   });
+        at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:196:27
+        at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:194:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/content-Content-Validation-7684e-al-World-Assets-information-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/content-Content-Validation-7684e-al-World-Assets-information-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/content-Content-Validation-7684e-al-World-Assets-information-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/content-Content-Validation-7684e-al-World-Assets-information-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/content-Content-Validation-7684e-al-World-Assets-information-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|content-Content-Validation-7684e-al-World-Assets-information-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|content-Content-Validation-7684e-al-World-Assets-information-chromium/video.webm]]
+
+[[ATTACHMENT|content-Content-Validation-7684e-al-World-Assets-information-chromium/error-context.md]]
+
+[[ATTACHMENT|content-Content-Validation-7684e-al-World-Assets-information-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Content Validation › Mobile App Download Links Validation › should have valid external links for app downloads" classname="content.spec.ts" time="4.104">
+</testcase>
+<testcase name="Content Validation › Content Accessibility › should have accessible download buttons" classname="content.spec.ts" time="16.22">
+<failure message="content.spec.ts:230:9 should have accessible download buttons" type="FAILURE">
+<![CDATA[  [chromium] › content.spec.ts:230:9 › Content Validation › Content Accessibility › should have accessible download buttons › Navigate to download section 
+
+    TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('text=Trade on the Go')
+
+
+       at ../pages/BasePage.ts:93
+
+      91 |    */
+      92 |   async scrollIntoView(locator: Locator): Promise<void> {
+    > 93 |     await locator.scrollIntoViewIfNeeded();
+         |                   ^
+      94 |   }
+      95 |
+      96 |   /**
+        at HomePage.scrollIntoView (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:93:19)
+        at HomePage.scrollToDownloadSection (/Users/ranalqur/multibank-automation/src/pages/Homepage.ts:279:16)
+        at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:232:24
+        at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:231:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/content-Content-Validation-99af0-accessible-download-buttons-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/content-Content-Validation-99af0-accessible-download-buttons-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/content-Content-Validation-99af0-accessible-download-buttons-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/content-Content-Validation-99af0-accessible-download-buttons-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/content-Content-Validation-99af0-accessible-download-buttons-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|content-Content-Validation-99af0-accessible-download-buttons-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|content-Content-Validation-99af0-accessible-download-buttons-chromium/video.webm]]
+
+[[ATTACHMENT|content-Content-Validation-99af0-accessible-download-buttons-chromium/error-context.md]]
+
+[[ATTACHMENT|content-Content-Validation-99af0-accessible-download-buttons-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="navigation.spec.ts" timestamp="2025-12-09T11:26:17.911Z" hostname="chromium" tests="10" failures="9" skipped="0" time="151.474" errors="0">
+<testcase name="Navigation &amp; Layout › should display logo in header" classname="navigation.spec.ts" time="9.895">
+<failure message="navigation.spec.ts:22:7 should display logo in header" type="FAILURE">
+<![CDATA[  [chromium] › navigation.spec.ts:22:7 › Navigation & Layout › should display logo in header › Verify logo is visible 
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+      23 |     await test.step('Verify logo is visible', async () => {
+      24 |       const isVisible = await navigationPage.isLogoVisible();
+    > 25 |       expect(isVisible).toBeTruthy();
+         |                         ^
+      26 |     });
+      27 |   });
+      28 |
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:25:25
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:23:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layout-should-display-logo-in-header-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layout-should-display-logo-in-header-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/navigation-Navigation-Layout-should-display-logo-in-header-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layout-should-display-logo-in-header-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/navigation-Navigation-Layout-should-display-logo-in-header-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|navigation-Navigation-Layout-should-display-logo-in-header-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|navigation-Navigation-Layout-should-display-logo-in-header-chromium/video.webm]]
+
+[[ATTACHMENT|navigation-Navigation-Layout-should-display-logo-in-header-chromium/error-context.md]]
+
+[[ATTACHMENT|navigation-Navigation-Layout-should-display-logo-in-header-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigation &amp; Layout › should display all main navigation menu items" classname="navigation.spec.ts" time="9.888">
+<failure message="navigation.spec.ts:29:7 should display all main navigation menu items" type="FAILURE">
+<![CDATA[  [chromium] › navigation.spec.ts:29:7 › Navigation & Layout › should display all main navigation menu items › Verify Trade dropdown 
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+      40 |     await test.step('Verify Trade dropdown', async () => {
+      41 |       const isTradeVisible = await navigationPage.isTradeDropdownVisible();
+    > 42 |       expect(isTradeVisible).toBeTruthy();
+         |                              ^
+      43 |     });
+      44 |
+      45 |     await test.step('Verify Features dropdown', async () => {
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:42:30
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:40:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-ffa47--main-navigation-menu-items-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-ffa47--main-navigation-menu-items-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/navigation-Navigation-Layo-ffa47--main-navigation-menu-items-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-ffa47--main-navigation-menu-items-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/navigation-Navigation-Layo-ffa47--main-navigation-menu-items-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|navigation-Navigation-Layo-ffa47--main-navigation-menu-items-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-ffa47--main-navigation-menu-items-chromium/video.webm]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-ffa47--main-navigation-menu-items-chromium/error-context.md]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-ffa47--main-navigation-menu-items-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigation &amp; Layout › should verify navigation menu contains all expected items from test data" classname="navigation.spec.ts" time="21.358">
+<failure message="navigation.spec.ts:61:7 should verify navigation menu contains all expected items from test data" type="FAILURE">
+<![CDATA[  [chromium] › navigation.spec.ts:61:7 › Navigation & Layout › should verify navigation menu contains all expected items from test data › Check all menu items are present 
+
+    TimeoutError: locator.waitFor: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('nav a, nav button').filter({ hasText: /Dashboard|Markets|Trade|Features|About Us|Support/ }).first() to be visible
+
+
+       at ../pages/BasePage.ts:70
+
+      68 |    */
+      69 |   async getAllTexts(locator: Locator): Promise<string[]> {
+    > 70 |     await locator.first().waitFor({ state: 'visible' });
+         |                           ^
+      71 |     return await locator.allTextContents();
+      72 |   }
+      73 |
+        at NavigationPage.getAllTexts (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:70:27)
+        at NavigationPage.getAllNavigationMenuText (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:316:23)
+        at NavigationPage.verifyNavigationMenuContains (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:323:34)
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:63:48
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:62:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-6485f-pected-items-from-test-data-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-6485f-pected-items-from-test-data-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/navigation-Navigation-Layo-6485f-pected-items-from-test-data-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-6485f-pected-items-from-test-data-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/navigation-Navigation-Layo-6485f-pected-items-from-test-data-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|navigation-Navigation-Layo-6485f-pected-items-from-test-data-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-6485f-pected-items-from-test-data-chromium/video.webm]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-6485f-pected-items-from-test-data-chromium/error-context.md]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-6485f-pected-items-from-test-data-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigation &amp; Layout › should navigate to Markets page when Markets link is clicked" classname="navigation.spec.ts" time="4.98">
+</testcase>
+<testcase name="Navigation &amp; Layout › should display Trade dropdown menu items on hover" classname="navigation.spec.ts" time="20.154">
+<failure message="navigation.spec.ts:82:7 should display Trade dropdown menu items on hover" type="FAILURE">
+<![CDATA[  [chromium] › navigation.spec.ts:82:7 › Navigation & Layout › should display Trade dropdown menu items on hover › Hover over Trade dropdown 
+
+    TimeoutError: locator.waitFor: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('button:has-text("Trade"), a:has-text("Trade"), nav *:has-text("Trade")').first() to be visible
+
+
+       at ../pages/BasePage.ts:101
+
+       99 |    */
+      100 |   async hover(locator: Locator): Promise<void> {
+    > 101 |     await locator.waitFor({ state: 'visible' });
+          |                   ^
+      102 |     await locator.hover();
+      103 |   }
+      104 |
+        at NavigationPage.hover (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:101:19)
+        at NavigationPage.hoverTradeDropdown (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:162:16)
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:84:28
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:83:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-ed58b-ropdown-menu-items-on-hover-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-ed58b-ropdown-menu-items-on-hover-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/navigation-Navigation-Layo-ed58b-ropdown-menu-items-on-hover-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-ed58b-ropdown-menu-items-on-hover-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/navigation-Navigation-Layo-ed58b-ropdown-menu-items-on-hover-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|navigation-Navigation-Layo-ed58b-ropdown-menu-items-on-hover-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-ed58b-ropdown-menu-items-on-hover-chromium/video.webm]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-ed58b-ropdown-menu-items-on-hover-chromium/error-context.md]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-ed58b-ropdown-menu-items-on-hover-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigation &amp; Layout › should display About Us dropdown menu items on hover" classname="navigation.spec.ts" time="20.295">
+<failure message="navigation.spec.ts:103:7 should display About Us dropdown menu items on hover" type="FAILURE">
+<![CDATA[  [chromium] › navigation.spec.ts:103:7 › Navigation & Layout › should display About Us dropdown menu items on hover › Hover over About Us dropdown 
+
+    TimeoutError: locator.waitFor: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('button:has-text("About Us"), a:has-text("About Us"), nav *:has-text("About Us")').first() to be visible
+
+
+       at ../pages/BasePage.ts:101
+
+       99 |    */
+      100 |   async hover(locator: Locator): Promise<void> {
+    > 101 |     await locator.waitFor({ state: 'visible' });
+          |                   ^
+      102 |     await locator.hover();
+      103 |   }
+      104 |
+        at NavigationPage.hover (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:101:19)
+        at NavigationPage.hoverAboutUsDropdown (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:246:16)
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:105:28
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:104:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-f7643-ropdown-menu-items-on-hover-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-f7643-ropdown-menu-items-on-hover-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/navigation-Navigation-Layo-f7643-ropdown-menu-items-on-hover-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-f7643-ropdown-menu-items-on-hover-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/navigation-Navigation-Layo-f7643-ropdown-menu-items-on-hover-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|navigation-Navigation-Layo-f7643-ropdown-menu-items-on-hover-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-f7643-ropdown-menu-items-on-hover-chromium/video.webm]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-f7643-ropdown-menu-items-on-hover-chromium/error-context.md]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-f7643-ropdown-menu-items-on-hover-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigation &amp; Layout › should navigate to home when logo is clicked" classname="navigation.spec.ts" time="20.927">
+<failure message="navigation.spec.ts:114:7 should navigate to home when logo is clicked" type="FAILURE">
+<![CDATA[  [chromium] › navigation.spec.ts:114:7 › Navigation & Layout › should navigate to home when logo is clicked › Click logo 
+
+    TimeoutError: locator.waitFor: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('img[alt*="MultiBank"], img[alt*="mb-logo"], img[alt*="logo"]').first() to be visible
+
+
+       at ../pages/BasePage.ts:50
+
+      48 |    */
+      49 |   async safeClick(locator: Locator): Promise<void> {
+    > 50 |     await locator.waitFor({ state: 'visible' });
+         |                   ^
+      51 |     await locator.click();
+      52 |   }
+      53 |
+        at NavigationPage.safeClick (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:50:19)
+        at NavigationPage.clickLogo (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:88:16)
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:121:28
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:120:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-e8d71-o-home-when-logo-is-clicked-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-e8d71-o-home-when-logo-is-clicked-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/navigation-Navigation-Layo-e8d71-o-home-when-logo-is-clicked-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-e8d71-o-home-when-logo-is-clicked-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/navigation-Navigation-Layo-e8d71-o-home-when-logo-is-clicked-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|navigation-Navigation-Layo-e8d71-o-home-when-logo-is-clicked-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-e8d71-o-home-when-logo-is-clicked-chromium/video.webm]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-e8d71-o-home-when-logo-is-clicked-chromium/error-context.md]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-e8d71-o-home-when-logo-is-clicked-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigation &amp; Layout › should display language selector" classname="navigation.spec.ts" time="10.244">
+<failure message="navigation.spec.ts:131:7 should display language selector" type="FAILURE">
+<![CDATA[  [chromium] › navigation.spec.ts:131:7 › Navigation & Layout › should display language selector › Verify language selector is visible 
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+      132 |     await test.step('Verify language selector is visible', async () => {
+      133 |       const isLanguageSelectorVisible = await navigationPage.isLanguageSelectorVisible();
+    > 134 |       expect(isLanguageSelectorVisible).toBeTruthy();
+          |                                         ^
+      135 |     });
+      136 |   });
+      137 |
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:134:41
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:132:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-4d202-d-display-language-selector-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-4d202-d-display-language-selector-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/navigation-Navigation-Layo-4d202-d-display-language-selector-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-4d202-d-display-language-selector-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/navigation-Navigation-Layo-4d202-d-display-language-selector-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|navigation-Navigation-Layo-4d202-d-display-language-selector-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-4d202-d-display-language-selector-chromium/video.webm]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-4d202-d-display-language-selector-chromium/error-context.md]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-4d202-d-display-language-selector-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigation &amp; Layout › Trade dropdown items should be clickable and functional" classname="navigation.spec.ts" time="23.104">
+<failure message="navigation.spec.ts:138:7 Trade dropdown items should be clickable and functional" type="FAILURE">
+<![CDATA[  [chromium] › navigation.spec.ts:138:7 › Navigation & Layout › Trade dropdown items should be clickable and functional › Click Spot from Trade dropdown 
+
+    TimeoutError: locator.waitFor: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('button:has-text("Trade"), a:has-text("Trade"), nav *:has-text("Trade")').first() to be visible
+
+
+       at ../pages/BasePage.ts:101
+
+       99 |    */
+      100 |   async hover(locator: Locator): Promise<void> {
+    > 101 |     await locator.waitFor({ state: 'visible' });
+          |                   ^
+      102 |     await locator.hover();
+      103 |   }
+      104 |
+        at NavigationPage.hover (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:101:19)
+        at NavigationPage.hoverTradeDropdown (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:162:16)
+        at NavigationPage.clickSpotMenuItem (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:186:16)
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:140:28
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:139:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-03ad3-be-clickable-and-functional-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-03ad3-be-clickable-and-functional-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/navigation-Navigation-Layo-03ad3-be-clickable-and-functional-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-03ad3-be-clickable-and-functional-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/navigation-Navigation-Layo-03ad3-be-clickable-and-functional-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|navigation-Navigation-Layo-03ad3-be-clickable-and-functional-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-03ad3-be-clickable-and-functional-chromium/video.webm]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-03ad3-be-clickable-and-functional-chromium/error-context.md]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-03ad3-be-clickable-and-functional-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigation &amp; Layout › should maintain navigation visibility across page scrolling" classname="navigation.spec.ts" time="10.629">
+<failure message="navigation.spec.ts:151:7 should maintain navigation visibility across page scrolling" type="FAILURE">
+<![CDATA[  [chromium] › navigation.spec.ts:151:7 › Navigation & Layout › should maintain navigation visibility across page scrolling › Verify navigation is still visible 
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+      157 |     await test.step('Verify navigation is still visible', async () => {
+      158 |       const isTradeVisible = await navigationPage.isTradeDropdownVisible();
+    > 159 |       expect(isTradeVisible).toBeTruthy();
+          |                              ^
+      160 |     });
+      161 |   });
+      162 | });
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:159:30
+        at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:157:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-43c5b-ility-across-page-scrolling-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-43c5b-ility-across-page-scrolling-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/navigation-Navigation-Layo-43c5b-ility-across-page-scrolling-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/navigation-Navigation-Layo-43c5b-ility-across-page-scrolling-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/navigation-Navigation-Layo-43c5b-ility-across-page-scrolling-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|navigation-Navigation-Layo-43c5b-ility-across-page-scrolling-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-43c5b-ility-across-page-scrolling-chromium/video.webm]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-43c5b-ility-across-page-scrolling-chromium/error-context.md]]
+
+[[ATTACHMENT|navigation-Navigation-Layo-43c5b-ility-across-page-scrolling-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="trading.spec.ts" timestamp="2025-12-09T11:26:17.911Z" hostname="chromium" tests="11" failures="6" skipped="0" time="106.385" errors="0">
+<testcase name="Trading Functionality › should display Spot trading section on homepage" classname="trading.spec.ts" time="21.637">
+<failure message="trading.spec.ts:23:7 should display Spot trading section on homepage" type="FAILURE">
+<![CDATA[  [chromium] › trading.spec.ts:23:7 › Trading Functionality › should display Spot trading section on homepage › Verify Spot heading text 
+
+    TimeoutError: locator.waitFor: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('h1:has-text("Spot"), h2:has-text("Spot"), h3:has-text("Spot")').first() to be visible
+
+
+       at ../pages/BasePage.ts:60
+
+      58 |    */
+      59 |   async getText(locator: Locator): Promise<string> {
+    > 60 |     await locator.waitFor({ state: 'visible' });
+         |                   ^
+      61 |     return (await locator.textContent()) || '';
+      62 |   }
+      63 |
+        at HomePage.getText (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:60:19)
+        at HomePage.getSpotHeadingText (/Users/ranalqur/multibank-automation/src/pages/Homepage.ts:93:23)
+        at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:30:42
+        at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:29:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-2c3c2-trading-section-on-homepage-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-2c3c2-trading-section-on-homepage-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/trading-Trading-Functional-2c3c2-trading-section-on-homepage-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-2c3c2-trading-section-on-homepage-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/trading-Trading-Functional-2c3c2-trading-section-on-homepage-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|trading-Trading-Functional-2c3c2-trading-section-on-homepage-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|trading-Trading-Functional-2c3c2-trading-section-on-homepage-chromium/video.webm]]
+
+[[ATTACHMENT|trading-Trading-Functional-2c3c2-trading-section-on-homepage-chromium/error-context.md]]
+
+[[ATTACHMENT|trading-Trading-Functional-2c3c2-trading-section-on-homepage-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Trading Functionality › should display trading pair categories (Favorites and All)" classname="trading.spec.ts" time="10.077">
+<failure message="trading.spec.ts:35:7 should display trading pair categories (Favorites and All)" type="FAILURE">
+<![CDATA[  [chromium] › trading.spec.ts:35:7 › Trading Functionality › should display trading pair categories (Favorites and All) › Verify Favorites tab is visible 
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+      36 |     await test.step('Verify Favorites tab is visible', async () => {
+      37 |       const isFavoritesVisible = await homePage.isFavoritesTabVisible();
+    > 38 |       expect(isFavoritesVisible).toBeTruthy();
+         |                                  ^
+      39 |     });
+      40 |
+      41 |     await test.step('Verify All tab is visible', async () => {
+        at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:38:34
+        at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:36:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-d32c2-tegories-Favorites-and-All--chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-d32c2-tegories-Favorites-and-All--chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/trading-Trading-Functional-d32c2-tegories-Favorites-and-All--chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-d32c2-tegories-Favorites-and-All--chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/trading-Trading-Functional-d32c2-tegories-Favorites-and-All--chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|trading-Trading-Functional-d32c2-tegories-Favorites-and-All--chromium/test-failed-1.png]]
+
+[[ATTACHMENT|trading-Trading-Functional-d32c2-tegories-Favorites-and-All--chromium/video.webm]]
+
+[[ATTACHMENT|trading-Trading-Functional-d32c2-tegories-Favorites-and-All--chromium/error-context.md]]
+
+[[ATTACHMENT|trading-Trading-Functional-d32c2-tegories-Favorites-and-All--chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Trading Functionality › should display trading pairs table with correct structure" classname="trading.spec.ts" time="9.946">
+<failure message="trading.spec.ts:47:7 should display trading pairs table with correct structure" type="FAILURE">
+<![CDATA[  [chromium] › trading.spec.ts:47:7 › Trading Functionality › should display trading pairs table with correct structure › Verify trading pairs table is visible 
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+      48 |     await test.step('Verify trading pairs table is visible', async () => {
+      49 |       const isTableVisible = await homePage.isTradingPairsTableVisible();
+    > 50 |       expect(isTableVisible).toBeTruthy();
+         |                              ^
+      51 |     });
+      52 |
+      53 |     await test.step('Verify table has all required columns', async () => {
+        at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:50:30
+        at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:48:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-883e0-able-with-correct-structure-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-883e0-able-with-correct-structure-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/trading-Trading-Functional-883e0-able-with-correct-structure-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-883e0-able-with-correct-structure-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/trading-Trading-Functional-883e0-able-with-correct-structure-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|trading-Trading-Functional-883e0-able-with-correct-structure-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|trading-Trading-Functional-883e0-able-with-correct-structure-chromium/video.webm]]
+
+[[ATTACHMENT|trading-Trading-Functional-883e0-able-with-correct-structure-chromium/error-context.md]]
+
+[[ATTACHMENT|trading-Trading-Functional-883e0-able-with-correct-structure-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Trading Functionality › should verify all required table headers are present" classname="trading.spec.ts" time="4.835">
+<failure message="trading.spec.ts:61:7 should verify all required table headers are present" type="FAILURE">
+<![CDATA[  [chromium] › trading.spec.ts:61:7 › Trading Functionality › should verify all required table headers are present › Verify each required column exists 
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+      74 |           header.toLowerCase().includes(requiredColumn.toLowerCase())
+      75 |         );
+    > 76 |         expect(hasColumn).toBeTruthy();
+         |                           ^
+      77 |       }
+      78 |     });
+      79 |   });
+        at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:76:27
+        at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:69:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-cfe48-d-table-headers-are-present-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-cfe48-d-table-headers-are-present-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/trading-Trading-Functional-cfe48-d-table-headers-are-present-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-cfe48-d-table-headers-are-present-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/trading-Trading-Functional-cfe48-d-table-headers-are-present-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|trading-Trading-Functional-cfe48-d-table-headers-are-present-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|trading-Trading-Functional-cfe48-d-table-headers-are-present-chromium/video.webm]]
+
+[[ATTACHMENT|trading-Trading-Functional-cfe48-d-table-headers-are-present-chromium/error-context.md]]
+
+[[ATTACHMENT|trading-Trading-Functional-cfe48-d-table-headers-are-present-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Trading Functionality › should display Market Sentiment section" classname="trading.spec.ts" time="8.084">
+</testcase>
+<testcase name="Trading Functionality › should display Investment Opportunities section" classname="trading.spec.ts" time="10.796">
+<failure message="trading.spec.ts:88:7 should display Investment Opportunities section" type="FAILURE">
+<![CDATA[  [chromium] › trading.spec.ts:88:7 › Trading Functionality › should display Investment Opportunities section › Verify MBG Token section is visible 
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+      94 |     await test.step('Verify MBG Token section is visible', async () => {
+      95 |       const isMBGVisible = await homePage.isMBGSectionVisible();
+    > 96 |       expect(isMBGVisible).toBeTruthy();
+         |                            ^
+      97 |     });
+      98 |
+      99 |     await test.step('Verify RWA section is visible', async () => {
+        at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:96:28
+        at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:94:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-7e999-tment-Opportunities-section-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-7e999-tment-Opportunities-section-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/trading-Trading-Functional-7e999-tment-Opportunities-section-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-7e999-tment-Opportunities-section-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/trading-Trading-Functional-7e999-tment-Opportunities-section-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|trading-Trading-Functional-7e999-tment-Opportunities-section-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|trading-Trading-Functional-7e999-tment-Opportunities-section-chromium/video.webm]]
+
+[[ATTACHMENT|trading-Trading-Functional-7e999-tment-Opportunities-section-chromium/error-context.md]]
+
+[[ATTACHMENT|trading-Trading-Functional-7e999-tment-Opportunities-section-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Trading Functionality › should display Quick Access Tools section" classname="trading.spec.ts" time="5.051">
+</testcase>
+<testcase name="Trading Functionality › should allow switching between Favorites and All tabs" classname="trading.spec.ts" time="19.846">
+<failure message="trading.spec.ts:112:7 should allow switching between Favorites and All tabs" type="FAILURE">
+<![CDATA[  [chromium] › trading.spec.ts:112:7 › Trading Functionality › should allow switching between Favorites and All tabs › Click on All tab 
+
+    TimeoutError: locator.waitFor: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('button:has-text("All"), a:has-text("All"), [role="tab"]:has-text("All")').first() to be visible
+
+
+       at ../pages/BasePage.ts:50
+
+      48 |    */
+      49 |   async safeClick(locator: Locator): Promise<void> {
+    > 50 |     await locator.waitFor({ state: 'visible' });
+         |                   ^
+      51 |     await locator.click();
+      52 |   }
+      53 |
+        at HomePage.safeClick (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:50:19)
+        at HomePage.clickAllTab (/Users/ranalqur/multibank-automation/src/pages/Homepage.ts:121:16)
+        at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:114:22
+        at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:113:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-8d5fc-ween-Favorites-and-All-tabs-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-8d5fc-ween-Favorites-and-All-tabs-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/trading-Trading-Functional-8d5fc-ween-Favorites-and-All-tabs-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../test-results/trading-Trading-Functional-8d5fc-ween-Favorites-and-All-tabs-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../test-results/trading-Trading-Functional-8d5fc-ween-Favorites-and-All-tabs-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|trading-Trading-Functional-8d5fc-ween-Favorites-and-All-tabs-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|trading-Trading-Functional-8d5fc-ween-Favorites-and-All-tabs-chromium/video.webm]]
+
+[[ATTACHMENT|trading-Trading-Functional-8d5fc-ween-Favorites-and-All-tabs-chromium/error-context.md]]
+
+[[ATTACHMENT|trading-Trading-Functional-8d5fc-ween-Favorites-and-All-tabs-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Trading Functionality › should display Market News section" classname="trading.spec.ts" time="4.256">
+</testcase>
+<testcase name="Trading Functionality › should have trading pairs table headers in correct order" classname="trading.spec.ts" time="4.608">
+</testcase>
+<testcase name="Trading Functionality › should maintain spot trading section visibility across different viewport sizes" classname="trading.spec.ts" time="7.249">
+</testcase>
+</testsuite>
+</testsuites>

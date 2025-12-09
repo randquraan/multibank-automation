@@ -1,0 +1,474 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - link [ref=e7] [cursor=pointer]:
+          - /url: https://trade.multibank.io/
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - link "Dashboard" [ref=e10] [cursor=pointer]:
+              - /url: /
+            - link "Markets" [ref=e11] [cursor=pointer]:
+              - /url: /markets
+            - generic [ref=e15] [cursor=pointer]:
+              - text: Trade
+              - img [ref=e17]
+            - generic [ref=e22] [cursor=pointer]:
+              - text: More
+              - img [ref=e24]
+          - generic [ref=e26]:
+            - generic [ref=e27]:
+              - link "Log In" [ref=e28] [cursor=pointer]:
+                - /url: /login
+                - generic [ref=e29]: Log In
+              - link "Sign Up" [ref=e30] [cursor=pointer]:
+                - /url: /register
+                - generic [ref=e31]: Sign Up
+            - generic [ref=e37] [cursor=pointer]:
+              - img [ref=e39]
+              - text: EN
+              - img [ref=e42]
+    - generic [ref=e45]:
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - generic [ref=e48]: Trade Crypto. Fast & Secure
+          - generic [ref=e49]: Buy and sell BTC, ETH, and top altcoins with confidence. Seamless spot trading on a high-speed, secure blockchain platform — built for performance, built for the future.
+        - link "Sign Up" [ref=e50] [cursor=pointer]:
+          - /url: /register?skipRegistration=true
+          - generic [ref=e51]: Sign Up
+          - img [ref=e53]
+      - generic [ref=e55]:
+        - img "header-bg" [ref=e57]
+        - img "hero-image" [ref=e59]
+    - generic [ref=e65]:
+      - generic [ref=e68]:
+        - heading [level=1]
+        - generic [ref=e69]:
+          - generic [ref=e70]:
+            - generic [ref=e72]:
+              - button "Spot" [ref=e74] [cursor=pointer]
+              - generic [ref=e75]:
+                - generic [ref=e83]:
+                  - generic [ref=e86] [cursor=pointer]:
+                    - text: Favorites
+                    - img [ref=e88]
+                  - generic [ref=e92] [cursor=pointer]: All
+                  - generic [ref=e95] [cursor=pointer]: USDT
+                  - generic [ref=e98] [cursor=pointer]: BTC
+                  - generic [ref=e101] [cursor=pointer]: FIAT
+                  - button [ref=e104] [cursor=pointer]:
+                    - text: Themes
+                    - img [ref=e106]
+                - button [ref=e108] [cursor=pointer]:
+                  - img [ref=e110]
+            - table [ref=e117]:
+              - rowgroup [ref=e118]:
+                - row "Pair Price 24h Change High Low Last 7 days" [ref=e119]:
+                  - columnheader [ref=e120]
+                  - columnheader "Pair" [ref=e121] [cursor=pointer]:
+                    - generic [ref=e123]: Pair
+                  - columnheader "Price" [ref=e124] [cursor=pointer]:
+                    - generic [ref=e126]: Price
+                  - columnheader "24h Change" [ref=e127] [cursor=pointer]:
+                    - generic [ref=e129]: 24h Change
+                  - columnheader "High" [ref=e130] [cursor=pointer]:
+                    - generic [ref=e132]: High
+                  - columnheader "Low" [ref=e133] [cursor=pointer]:
+                    - generic [ref=e135]: Low
+                  - columnheader "Last 7 days" [ref=e136] [cursor=pointer]:
+                    - generic [ref=e138]: Last 7 days
+              - rowgroup [ref=e139]:
+                - row [ref=e140] [cursor=pointer]:
+                  - cell [ref=e141]
+                  - cell [ref=e143]
+                  - cell [ref=e145]
+                  - cell [ref=e147]
+                  - cell [ref=e149]
+                  - cell [ref=e151]
+                  - cell [ref=e153]
+                - row [ref=e155] [cursor=pointer]:
+                  - cell [ref=e156]
+                  - cell [ref=e158]
+                  - cell [ref=e160]
+                  - cell [ref=e162]
+                  - cell [ref=e164]
+                  - cell [ref=e166]
+                  - cell [ref=e168]
+                - row [ref=e170] [cursor=pointer]:
+                  - cell [ref=e171]
+                  - cell [ref=e173]
+                  - cell [ref=e175]
+                  - cell [ref=e177]
+                  - cell [ref=e179]
+                  - cell [ref=e181]
+                  - cell [ref=e183]
+                - row [ref=e185] [cursor=pointer]:
+                  - cell [ref=e186]
+                  - cell [ref=e188]
+                  - cell [ref=e190]
+                  - cell [ref=e192]
+                  - cell [ref=e194]
+                  - cell [ref=e196]
+                  - cell [ref=e198]
+                - row [ref=e200] [cursor=pointer]:
+                  - cell [ref=e201]
+                  - cell [ref=e203]
+                  - cell [ref=e205]
+                  - cell [ref=e207]
+                  - cell [ref=e209]
+                  - cell [ref=e211]
+                  - cell [ref=e213]
+          - generic [ref=e215]:
+            - generic [ref=e217]:
+              - heading "Pay Trading Fees with MBG" [level=5] [ref=e218]
+              - paragraph [ref=e219]: Instead of paying trading fees in base or quote currency, pay an equivalent amount with MBG.
+              - generic [ref=e220] [cursor=pointer]:
+                - text: Learn More
+                - img [ref=e222]
+            - generic [ref=e225]:
+              - heading "Market Sentiment" [level=4] [ref=e226]
+              - generic [ref=e227]:
+                - img [ref=e228]
+                - generic [ref=e242]:
+                  - generic [ref=e243]: "22"
+                  - generic [ref=e244]: Extreme Fear Index
+            - generic [ref=e245]:
+              - generic [ref=e248]:
+                - button "Top Gainers" [ref=e249] [cursor=pointer]:
+                  - generic [ref=e250]: Top Gainers
+                - button "Top Losers" [ref=e251] [cursor=pointer]:
+                  - generic [ref=e252]: Top Losers
+              - table [ref=e258]:
+                - rowgroup:
+                  - row
+                - rowgroup [ref=e259]:
+                  - row "SHIB Shiba Inu SHIB 0.93% $ 0" [ref=e260]:
+                    - cell "SHIB Shiba Inu SHIB" [ref=e261]:
+                      - generic [ref=e263]:
+                        - img "SHIB" [ref=e264]
+                        - generic [ref=e265]:
+                          - generic [ref=e266]: Shiba Inu
+                          - generic [ref=e267]: SHIB
+                    - cell "0.93%" [ref=e268]:
+                      - generic [ref=e270]:
+                        - img [ref=e272]
+                        - generic [ref=e274]: 0.93%
+                    - cell "$ 0" [ref=e275]
+                  - row "USDC USDC USDC 0.01% $ 0.999" [ref=e276]:
+                    - cell "USDC USDC USDC" [ref=e277]:
+                      - generic [ref=e279]:
+                        - img "USDC" [ref=e280]
+                        - generic [ref=e281]:
+                          - generic [ref=e282]: USDC
+                          - generic [ref=e283]: USDC
+                    - cell "0.01%" [ref=e284]:
+                      - generic [ref=e286]:
+                        - img [ref=e288]
+                        - generic [ref=e290]: 0.01%
+                    - cell "$ 0.999" [ref=e291]
+                  - row "USDT Tether USDT 0% $ 0.999" [ref=e292]:
+                    - cell "USDT Tether USDT" [ref=e293]:
+                      - generic [ref=e295]:
+                        - img "USDT" [ref=e296]
+                        - generic [ref=e297]:
+                          - generic [ref=e298]: Tether
+                          - generic [ref=e299]: USDT
+                    - cell "0%" [ref=e300]:
+                      - generic [ref=e302]:
+                        - img [ref=e304]
+                        - generic [ref=e306]: 0%
+                    - cell "$ 0.999" [ref=e307]
+                  - row "DAI Dai DAI 0.01% $ 1" [ref=e308]:
+                    - cell "DAI Dai DAI" [ref=e309]:
+                      - generic [ref=e311]:
+                        - img "DAI" [ref=e312]
+                        - generic [ref=e313]:
+                          - generic [ref=e314]: Dai
+                          - generic [ref=e315]: DAI
+                    - cell "0.01%" [ref=e316]:
+                      - generic [ref=e318]:
+                        - img [ref=e320]
+                        - generic [ref=e322]: 0.01%
+                    - cell "$ 1" [ref=e323]
+                  - row "AVAX Avalanche AVAX 0.1% $ 13.527" [ref=e324]:
+                    - cell "AVAX Avalanche AVAX" [ref=e325]:
+                      - generic [ref=e327]:
+                        - img "AVAX" [ref=e328]
+                        - generic [ref=e329]:
+                          - generic [ref=e330]: Avalanche
+                          - generic [ref=e331]: AVAX
+                    - cell "0.1%" [ref=e332]:
+                      - generic [ref=e334]:
+                        - img [ref=e336]
+                        - generic [ref=e338]: 0.1%
+                    - cell "$ 13.527" [ref=e339]
+      - generic [ref=e340]:
+        - heading "Investment Opportunities" [level=1] [ref=e341]
+        - generic [ref=e342]:
+          - generic [ref=e343]:
+            - generic [ref=e344]:
+              - generic [ref=e345]:
+                - generic [ref=e346]:
+                  - img "title" [ref=e348]
+                  - generic [ref=e349]: Backed by $29B in Real Assets Across MultiBank Group's 4 Pillars
+                - link "Buy Now" [ref=e350] [cursor=pointer]:
+                  - /url: /trade/MBG_USDT
+                  - generic [ref=e351]: Buy Now
+                  - img [ref=e353]
+              - img "icon" [ref=e356]
+            - img "bg" [ref=e357]
+          - generic [ref=e358]:
+            - generic [ref=e359]:
+              - generic [ref=e360]:
+                - generic [ref=e361]:
+                  - img "title" [ref=e363]
+                  - generic [ref=e364]: Invest in tokenized Real World Assets
+                - generic [ref=e365]: Coming Soon
+              - img "icon" [ref=e367]
+            - img "bg" [ref=e368]
+      - generic [ref=e369]:
+        - heading "Quick Access Tools" [level=1] [ref=e370]
+        - generic [ref=e371]:
+          - generic [ref=e372]:
+            - generic [ref=e373]:
+              - heading "Convert Your Assets" [level=4] [ref=e374]
+              - generic [ref=e375]: Easily convert one cryptocurrency to another, with no fees.
+            - button "Convert" [ref=e376] [cursor=pointer]:
+              - generic [ref=e377]: Convert
+          - generic [ref=e378]:
+            - img [ref=e380] [cursor=pointer]
+            - generic [ref=e382]:
+              - heading "Quick Buy Crypto" [level=4] [ref=e383]
+              - generic [ref=e384]: Buy Crypto Instantly using your credit or debit card.
+            - button "Instant Buy" [ref=e385] [cursor=pointer]:
+              - generic [ref=e386]: Instant Buy
+          - generic [ref=e387]:
+            - img [ref=e389] [cursor=pointer]
+            - generic [ref=e391]:
+              - heading "Quick Sell Your Assets" [level=4] [ref=e392]
+              - generic [ref=e393]: Panic Sell is a powerful tool that allows you to sell all your crypto assets in just one click.
+            - button "Panic Sell" [ref=e394] [cursor=pointer]:
+              - generic [ref=e395]: Panic Sell
+      - generic [ref=e396]:
+        - generic [ref=e397]:
+          - heading "Trade on the Go" [level=1] [ref=e398]
+          - generic [ref=e399]:
+            - generic [ref=e400]:
+              - generic [ref=e401]:
+                - generic [ref=e402]: Download MultiBank.io App
+                - paragraph [ref=e403]: Stay updated on recent prices using the mobile app.
+                - generic [ref=e404]:
+                  - link "app-store Available on App Store" [ref=e405] [cursor=pointer]:
+                    - /url: https://apps.apple.com/ae/app/multibank-io-buy-btc-crypto/id1592119946
+                    - generic [ref=e406]:
+                      - img "app-store" [ref=e407]
+                      - generic [ref=e408]:
+                        - paragraph [ref=e409]: Available on
+                        - heading "App Store" [level=3] [ref=e410]
+                  - link "google-play Available on Google Play" [ref=e411] [cursor=pointer]:
+                    - /url: https://play.google.com/store/apps/details?id=com.multibank.app&pli=1
+                    - generic [ref=e412]:
+                      - img "google-play" [ref=e413]
+                      - generic [ref=e414]:
+                        - paragraph [ref=e415]: Available on
+                        - heading "Google Play" [level=3] [ref=e416]
+              - generic [ref=e417]:
+                - img "qr-code" [ref=e418]
+                - generic [ref=e419]:
+                  - paragraph [ref=e420]: Scan now to download
+                  - paragraph [ref=e421]: iOS & Android
+            - img "bg" [ref=e422]
+        - generic [ref=e423]:
+          - heading "Market News" [level=1] [ref=e424]
+          - generic [ref=e429]:
+            - generic [ref=e430]:
+              - generic [ref=e431]: Top stories
+              - generic [ref=e432]: Dec 09, 2025
+            - generic [ref=e433]:
+              - generic [ref=e436] [cursor=pointer]:
+                - generic [ref=e437]: Bernie Moreno Says Crypto Bill Talks 'Frustrating' But Opposes Settling For 'Bad Deal' To 'Placate People' Who Don't Understand
+                - generic [ref=e438]:
+                  - generic [ref=e439]: Dec 09, 2025
+                  - img [ref=e441]
+                  - generic [ref=e443]: Aniket Verma
+              - generic [ref=e447] [cursor=pointer]:
+                - generic [ref=e448]: Brian Armstrong Says US Entering 'Golden Age For Freedom' – Coinbase CEO Highlights Opportunity To 'Update' Financial System With Crypto
+                - generic [ref=e449]:
+                  - generic [ref=e450]: Dec 09, 2025
+                  - img [ref=e452]
+                  - generic [ref=e454]: Aniket Verma
+              - generic [ref=e458] [cursor=pointer]:
+                - generic [ref=e459]: Bitcoin, Ethereum And Dogecoin Erased Their 2025 Gains, But This Privacy-Focused Coin Is This Year's Best Performing Crypto With Over 600% Returns
+                - generic [ref=e460]:
+                  - generic [ref=e461]: Dec 09, 2025
+                  - img [ref=e463]
+                  - generic [ref=e465]: Aniket Verma
+              - generic [ref=e469] [cursor=pointer]:
+                - generic [ref=e470]: "Jamie Dimon Says Blockchain Is 'Real' And Becoming More Effective And Efficient: JPMorgan Ready To Tap In To The Technology, Says CEO"
+                - generic [ref=e471]:
+                  - generic [ref=e472]: Dec 09, 2025
+                  - img [ref=e474]
+                  - generic [ref=e476]: Aniket Verma
+              - generic [ref=e480] [cursor=pointer]:
+                - generic [ref=e481]: Anthony Scaramucci Praises Michael Saylor's 'Really Smart' Approach That Will 'Strengthen' Bitcoin-Focused Strategy's Balance Sheet
+                - generic [ref=e482]:
+                  - generic [ref=e483]: Dec 08, 2025
+                  - img [ref=e485]
+                  - generic [ref=e487]: Aniket Verma
+              - generic [ref=e491] [cursor=pointer]:
+                - generic [ref=e492]: "Bitcoin, Ethereum, XRP Hold Steady, Dogecoin Gains Amid Focus On Fed's Interest Rate Moves: Analyst Sees 'Classic Sell The News Type Of Correction'"
+                - generic [ref=e493]:
+                  - generic [ref=e494]: Dec 08, 2025
+                  - img [ref=e496]
+                  - generic [ref=e498]: Aniket Verma
+              - generic [ref=e502] [cursor=pointer]:
+                - generic [ref=e503]: XRP ETFs Are Booming As Ethereum Funds Bleed — What's Driving The Split?
+                - generic [ref=e504]:
+                  - generic [ref=e505]: Dec 08, 2025
+                  - img [ref=e507]
+                  - generic [ref=e509]: Chandrima Sanyal
+              - generic [ref=e513] [cursor=pointer]:
+                - generic [ref=e514]: Bitcoin's New 2026 Target Is $150,000, Bernstein Says
+                - generic [ref=e515]:
+                  - generic [ref=e516]: Dec 08, 2025
+                  - img [ref=e518]
+                  - generic [ref=e520]: Parshwa Turakhiya
+              - generic [ref=e524] [cursor=pointer]:
+                - generic [ref=e525]: Bitcoin Breaks Below $90,000 As Ethereum, XRP, Dogecoin Turn Cautious Before FOMC
+                - generic [ref=e526]:
+                  - generic [ref=e527]: Dec 08, 2025
+                  - img [ref=e529]
+                  - generic [ref=e531]: Khyathi Dalal
+              - generic [ref=e535] [cursor=pointer]:
+                - generic [ref=e536]: Solana Leads In Adoption, But ADA's 5% Spike Steals The Show
+                - generic [ref=e537]:
+                  - generic [ref=e538]: Dec 08, 2025
+                  - img [ref=e540]
+                  - generic [ref=e542]: Parshwa Turakhiya
+              - generic [ref=e546] [cursor=pointer]:
+                - generic [ref=e547]: IRS Rule Changes In 2026 Bitcoin, Ethereum, XRP Traders Need To Know About
+                - generic [ref=e548]:
+                  - generic [ref=e549]: Dec 08, 2025
+                  - img [ref=e551]
+                  - generic [ref=e553]: Khyathi Dalal
+              - generic [ref=e557] [cursor=pointer]:
+                - generic [ref=e558]: December 10th Fed Decision Could Make Or Break Bitcoin's $100K Dreams
+                - generic [ref=e559]:
+                  - generic [ref=e560]: Dec 08, 2025
+                  - img [ref=e562]
+                  - generic [ref=e564]: Hillary Remy
+              - generic [ref=e568] [cursor=pointer]:
+                - generic [ref=e569]: BitMine Adds 138,000 ETH, But BMNR Still Down 60% From The Highs
+                - generic [ref=e570]:
+                  - generic [ref=e571]: Dec 08, 2025
+                  - img [ref=e573]
+                  - generic [ref=e575]: Parshwa Turakhiya
+              - generic [ref=e579] [cursor=pointer]:
+                - generic [ref=e580]: Strategy Buys Biggest BTC Stack In 5 Months—But MSTR Can't Catch A Break
+                - generic [ref=e581]:
+                  - generic [ref=e582]: Dec 08, 2025
+                  - img [ref=e584]
+                  - generic [ref=e586]: Parshwa Turakhiya
+              - generic [ref=e590] [cursor=pointer]:
+                - generic [ref=e591]: Robinhood Adds XRP, Dogecoin, Solana Trading Pairs For European Markets
+                - generic [ref=e592]:
+                  - generic [ref=e593]: Dec 08, 2025
+                  - img [ref=e595]
+                  - generic [ref=e597]: Khyathi Dalal
+      - generic [ref=e601]:
+        - button [ref=e602] [cursor=pointer]:
+          - img [ref=e604]
+        - generic [ref=e606]:
+          - generic [ref=e608]:
+            - generic [ref=e611]:
+              - generic [ref=e612]:
+                - generic [ref=e613]: Use Instant Buy to get your first Crypto with your card!
+                - generic [ref=e614] [cursor=pointer]:
+                  - generic [ref=e615]: Buy Crypto
+                  - img [ref=e617]
+              - img [ref=e619]
+            - generic [ref=e622]:
+              - generic [ref=e623]:
+                - generic [ref=e624]: Deposit using Card or Wire Transfer
+                - generic [ref=e625] [cursor=pointer]:
+                  - generic [ref=e626]: Deposit
+                  - img [ref=e628]
+              - img [ref=e630]
+            - generic [ref=e633]:
+              - generic [ref=e634]:
+                - generic [ref=e635]:
+                  - text: Contact our
+                  - generic [ref=e636]: 24/7 Customer Support
+                  - text: for any inquiries
+                - generic [ref=e637] [cursor=pointer]:
+                  - generic [ref=e638]: Contact support
+                  - img [ref=e640]
+              - img [ref=e642]
+            - generic [ref=e645]:
+              - generic [ref=e646]:
+                - generic [ref=e647]: Use Instant Buy to get your first Crypto with your card!
+                - generic [ref=e648] [cursor=pointer]:
+                  - generic [ref=e649]: Buy Crypto
+                  - img [ref=e651]
+              - img [ref=e653]
+            - generic [ref=e656]:
+              - generic [ref=e657]:
+                - generic [ref=e658]:
+                  - text: Deposit using Card or Wire
+                  - text: Transfer
+                - generic [ref=e659] [cursor=pointer]:
+                  - generic [ref=e660]: Deposit
+                  - img [ref=e662]
+              - img "Banner image" [ref=e664]
+            - generic [ref=e667]:
+              - generic [ref=e668]:
+                - generic [ref=e669]:
+                  - text: Contact our
+                  - generic [ref=e670]: 24/7 Customer Support
+                  - text: for any inquiries
+                - generic [ref=e671] [cursor=pointer]:
+                  - generic [ref=e672]: Contact support
+                  - img [ref=e674]
+              - img [ref=e676]
+            - generic [ref=e679]:
+              - generic [ref=e680]:
+                - generic [ref=e681]: Use Instant Buy to get your first Crypto with your card!
+                - generic [ref=e682] [cursor=pointer]:
+                  - generic [ref=e683]: Buy Crypto
+                  - img [ref=e685]
+              - img [ref=e687]
+            - generic [ref=e690]:
+              - generic [ref=e691]:
+                - generic [ref=e692]: Deposit using Card or Wire Transfer
+                - generic [ref=e693] [cursor=pointer]:
+                  - generic [ref=e694]: Deposit
+                  - img [ref=e696]
+              - img [ref=e698]
+            - generic [ref=e701]:
+              - generic [ref=e702]:
+                - generic [ref=e703]:
+                  - text: Contact our
+                  - generic [ref=e704]: 24/7 Customer Support
+                  - text: for any inquiries
+                - generic [ref=e705] [cursor=pointer]:
+                  - generic [ref=e706]: Contact support
+                  - img [ref=e708]
+              - img [ref=e710]
+          - list [ref=e711]:
+            - listitem [ref=e712]:
+              - img [ref=e715] [cursor=pointer]
+            - listitem [ref=e717]:
+              - img [ref=e720] [cursor=pointer]
+            - listitem [ref=e722]:
+              - img [ref=e725] [cursor=pointer]
+        - button [ref=e727] [cursor=pointer]:
+          - img [ref=e729]
+  - alert [ref=e731]
+  - iframe [ref=e733]:
+    - main [ref=f7e2]:
+      - button "Open LiveChat chat widget" [ref=f7e6] [cursor=pointer]:
+        - img [ref=f7e8]
+```

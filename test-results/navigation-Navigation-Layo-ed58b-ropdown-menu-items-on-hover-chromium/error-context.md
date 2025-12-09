@@ -1,0 +1,710 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - link [ref=e7] [cursor=pointer]:
+          - /url: https://trade.multibank.io/
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - link "Dashboard" [ref=e10] [cursor=pointer]:
+              - /url: /
+            - link "Markets" [ref=e11] [cursor=pointer]:
+              - /url: /markets
+            - generic [ref=e15] [cursor=pointer]:
+              - text: Trade
+              - img [ref=e17]
+            - generic [ref=e22] [cursor=pointer]:
+              - text: More
+              - img [ref=e24]
+          - generic [ref=e26]:
+            - generic [ref=e27]:
+              - link "Log In" [ref=e28] [cursor=pointer]:
+                - /url: /login
+                - generic [ref=e29]: Log In
+              - link "Sign Up" [ref=e30] [cursor=pointer]:
+                - /url: /register
+                - generic [ref=e31]: Sign Up
+            - generic [ref=e37] [cursor=pointer]:
+              - img [ref=e39]
+              - text: EN
+              - img [ref=e42]
+    - generic [ref=e45]:
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - generic [ref=e48]: Trade Crypto. Fast & Secure
+          - generic [ref=e49]: Buy and sell BTC, ETH, and top altcoins with confidence. Seamless spot trading on a high-speed, secure blockchain platform — built for performance, built for the future.
+        - link "Sign Up" [ref=e50] [cursor=pointer]:
+          - /url: /register?skipRegistration=true
+          - generic [ref=e51]: Sign Up
+          - img [ref=e53]
+      - generic [ref=e55]:
+        - img "header-bg" [ref=e57]
+        - img "hero-image" [ref=e59]
+    - generic [ref=e65]:
+      - generic [ref=e68]:
+        - heading [level=1]
+        - generic [ref=e69]:
+          - generic [ref=e70]:
+            - generic [ref=e72]:
+              - button "Spot" [ref=e74] [cursor=pointer]
+              - generic [ref=e75]:
+                - generic [ref=e83]:
+                  - generic [ref=e86] [cursor=pointer]:
+                    - text: Favorites
+                    - img [ref=e88]
+                  - generic [ref=e92] [cursor=pointer]: All
+                  - generic [ref=e95] [cursor=pointer]: USDT
+                  - generic [ref=e98] [cursor=pointer]: BTC
+                  - generic [ref=e101] [cursor=pointer]: FIAT
+                  - button [ref=e104] [cursor=pointer]:
+                    - text: Themes
+                    - img [ref=e106]
+                - button [ref=e108] [cursor=pointer]:
+                  - img [ref=e110]
+            - generic [ref=e112]:
+              - table [ref=e117]:
+                - rowgroup [ref=e118]:
+                  - row "Pair Price 24h Change High Low Last 7 days" [ref=e119]:
+                    - columnheader [ref=e120]
+                    - columnheader "Pair" [ref=e121] [cursor=pointer]:
+                      - generic [ref=e123]: Pair
+                    - columnheader "Price" [ref=e124] [cursor=pointer]:
+                      - generic [ref=e126]: Price
+                    - columnheader "24h Change" [ref=e127] [cursor=pointer]:
+                      - generic [ref=e129]: 24h Change
+                    - columnheader "High" [ref=e130] [cursor=pointer]:
+                      - generic [ref=e132]: High
+                    - columnheader "Low" [ref=e133] [cursor=pointer]:
+                      - generic [ref=e135]: Low
+                    - columnheader "Last 7 days" [ref=e136] [cursor=pointer]:
+                      - generic [ref=e138]: Last 7 days
+                - rowgroup [ref=e139]:
+                  - row "BTC AED BTC-AED 331,601.79 1.84 % 338,348.6 328,873.83" [ref=e140] [cursor=pointer]:
+                    - cell [ref=e141]:
+                      - img [ref=e145]
+                    - cell "BTC AED BTC-AED" [ref=e147]:
+                      - generic [ref=e148]:
+                        - generic [ref=e149]:
+                          - img "BTC" [ref=e150]
+                          - img "AED" [ref=e151]
+                        - text: BTC-AED
+                    - cell "331,601.79" [ref=e152]
+                    - cell "1.84 %" [ref=e153]:
+                      - generic [ref=e154]:
+                        - img [ref=e156]
+                        - generic [ref=e158]: "1.84"
+                        - generic [ref=e159]: "%"
+                    - cell "338,348.6" [ref=e160]:
+                      - generic [ref=e162]: 338,348.6
+                    - cell "328,873.83" [ref=e163]:
+                      - generic [ref=e165]: 328,873.83
+                    - cell [ref=e166]:
+                      - region [ref=e168]:
+                        - img [ref=e169]
+                  - row "DAI AED DAI-AED 3.66956 0.01 % 3.67397 3.66956" [ref=e176] [cursor=pointer]:
+                    - cell [ref=e177]:
+                      - img [ref=e181]
+                    - cell "DAI AED DAI-AED" [ref=e183]:
+                      - generic [ref=e184]:
+                        - generic [ref=e185]:
+                          - img "DAI" [ref=e186]
+                          - img "AED" [ref=e187]
+                        - text: DAI-AED
+                    - cell "3.66956" [ref=e188]
+                    - cell "0.01 %" [ref=e189]:
+                      - generic [ref=e190]:
+                        - img [ref=e192]
+                        - generic [ref=e194]: "0.01"
+                        - generic [ref=e195]: "%"
+                    - cell "3.67397" [ref=e196]:
+                      - generic [ref=e198]: "3.67397"
+                    - cell "3.66956" [ref=e199]:
+                      - generic [ref=e201]: "3.66956"
+                    - cell [ref=e202]:
+                      - region [ref=e204]:
+                        - img [ref=e205]
+                  - row "ETH AED ETH-AED 11,412.3 1.11 % 11,654.33 11,324.69" [ref=e212] [cursor=pointer]:
+                    - cell [ref=e213]:
+                      - img [ref=e217]
+                    - cell "ETH AED ETH-AED" [ref=e219]:
+                      - generic [ref=e220]:
+                        - generic [ref=e221]:
+                          - img "ETH" [ref=e222]
+                          - img "AED" [ref=e223]
+                        - text: ETH-AED
+                    - cell "11,412.3" [ref=e224]
+                    - cell "1.11 %" [ref=e225]:
+                      - generic [ref=e226]:
+                        - img [ref=e228]
+                        - generic [ref=e230]: "1.11"
+                        - generic [ref=e231]: "%"
+                    - cell "11,654.33" [ref=e232]:
+                      - generic [ref=e234]: 11,654.33
+                    - cell "11,324.69" [ref=e235]:
+                      - generic [ref=e237]: 11,324.69
+                    - cell [ref=e238]:
+                      - region [ref=e240]:
+                        - img [ref=e241]
+                  - row "USDC AED USDC-AED 3.6727 0.03 % 3.6729 3.6709" [ref=e248] [cursor=pointer]:
+                    - cell [ref=e249]:
+                      - img [ref=e253]
+                    - cell "USDC AED USDC-AED" [ref=e255]:
+                      - generic [ref=e256]:
+                        - generic [ref=e257]:
+                          - img "USDC" [ref=e258]
+                          - img "AED" [ref=e259]
+                        - text: USDC-AED
+                    - cell "3.6727" [ref=e260]
+                    - cell "0.03 %" [ref=e261]:
+                      - generic [ref=e262]:
+                        - img [ref=e264]
+                        - generic [ref=e266]: "0.03"
+                        - generic [ref=e267]: "%"
+                    - cell "3.6729" [ref=e268]:
+                      - generic [ref=e270]: "3.6729"
+                    - cell "3.6709" [ref=e271]:
+                      - generic [ref=e273]: "3.6709"
+                    - cell [ref=e274]:
+                      - region [ref=e276]:
+                        - img [ref=e277]
+                  - row "USDT AED USDT-AED 3.67125 0.01 % 3.6725 3.67099" [ref=e284] [cursor=pointer]:
+                    - cell [ref=e285]:
+                      - img [ref=e289]
+                    - cell "USDT AED USDT-AED" [ref=e291]:
+                      - generic [ref=e292]:
+                        - generic [ref=e293]:
+                          - img "USDT" [ref=e294]
+                          - img "AED" [ref=e295]
+                        - text: USDT-AED
+                    - cell "3.67125" [ref=e296]
+                    - cell "0.01 %" [ref=e297]:
+                      - generic [ref=e298]:
+                        - img [ref=e300]
+                        - generic [ref=e302]: "0.01"
+                        - generic [ref=e303]: "%"
+                    - cell "3.6725" [ref=e304]:
+                      - generic [ref=e306]: "3.6725"
+                    - cell "3.67099" [ref=e307]:
+                      - generic [ref=e309]: "3.67099"
+                    - cell [ref=e310]:
+                      - region [ref=e312]:
+                        - img [ref=e313]
+                  - row "AAVE BTC AAVE-BTC 0.002086 2.61 % 0.002191 0.00208" [ref=e320] [cursor=pointer]:
+                    - cell [ref=e321]:
+                      - img [ref=e325]
+                    - cell "AAVE BTC AAVE-BTC" [ref=e327]:
+                      - generic [ref=e328]:
+                        - generic [ref=e329]:
+                          - img "AAVE" [ref=e330]
+                          - img "BTC" [ref=e331]
+                        - text: AAVE-BTC
+                    - cell "0.002086" [ref=e332]
+                    - cell "2.61 %" [ref=e333]:
+                      - generic [ref=e334]:
+                        - img [ref=e336]
+                        - generic [ref=e338]: "2.61"
+                        - generic [ref=e339]: "%"
+                    - cell "0.002191" [ref=e340]:
+                      - generic [ref=e342]: "0.002191"
+                    - cell "0.00208" [ref=e343]:
+                      - generic [ref=e345]: "0.00208"
+                    - cell [ref=e346]:
+                      - region [ref=e348]:
+                        - img [ref=e349]
+                  - row "ADA BTC ADA-BTC 0.00000477 1.49 % 0.0000049 0.00000468" [ref=e356] [cursor=pointer]:
+                    - cell [ref=e357]:
+                      - img [ref=e361]
+                    - cell "ADA BTC ADA-BTC" [ref=e363]:
+                      - generic [ref=e364]:
+                        - generic [ref=e365]:
+                          - img "ADA" [ref=e366]
+                          - img "BTC" [ref=e367]
+                        - text: ADA-BTC
+                    - cell "0.00000477" [ref=e368]
+                    - cell "1.49 %" [ref=e369]:
+                      - generic [ref=e370]:
+                        - img [ref=e372]
+                        - generic [ref=e374]: "1.49"
+                        - generic [ref=e375]: "%"
+                    - cell "0.0000049" [ref=e376]:
+                      - generic [ref=e378]: "0.0000049"
+                    - cell "0.00000468" [ref=e379]:
+                      - generic [ref=e381]: "0.00000468"
+                    - cell [ref=e382]:
+                      - region [ref=e384]:
+                        - img [ref=e385]
+                  - row "AVAX BTC AVAX-BTC 0.00014997 0.26 % 0.00015256 0.00014887" [ref=e392] [cursor=pointer]:
+                    - cell [ref=e393]:
+                      - img [ref=e397]
+                    - cell "AVAX BTC AVAX-BTC" [ref=e399]:
+                      - generic [ref=e400]:
+                        - generic [ref=e401]:
+                          - img "AVAX" [ref=e402]
+                          - img "BTC" [ref=e403]
+                        - text: AVAX-BTC
+                    - cell "0.00014997" [ref=e404]
+                    - cell "0.26 %" [ref=e405]:
+                      - generic [ref=e406]:
+                        - img [ref=e408]
+                        - generic [ref=e410]: "0.26"
+                        - generic [ref=e411]: "%"
+                    - cell "0.00015256" [ref=e412]:
+                      - generic [ref=e414]: "0.00015256"
+                    - cell "0.00014887" [ref=e415]:
+                      - generic [ref=e417]: "0.00014887"
+                    - cell [ref=e418]:
+                      - region [ref=e420]:
+                        - img [ref=e421]
+                  - row "BCH BTC BCH-BTC 0.006346 1.78 % 0.006581 0.006312" [ref=e428] [cursor=pointer]:
+                    - cell [ref=e429]:
+                      - img [ref=e433]
+                    - cell "BCH BTC BCH-BTC" [ref=e435]:
+                      - generic [ref=e436]:
+                        - generic [ref=e437]:
+                          - img "BCH" [ref=e438]
+                          - img "BTC" [ref=e439]
+                        - text: BCH-BTC
+                    - cell "0.006346" [ref=e440]
+                    - cell "1.78 %" [ref=e441]:
+                      - generic [ref=e442]:
+                        - img [ref=e444]
+                        - generic [ref=e446]: "1.78"
+                        - generic [ref=e447]: "%"
+                    - cell "0.006581" [ref=e448]:
+                      - generic [ref=e450]: "0.006581"
+                    - cell "0.006312" [ref=e451]:
+                      - generic [ref=e453]: "0.006312"
+                    - cell [ref=e454]:
+                      - region [ref=e456]:
+                        - img [ref=e457]
+                  - row "DOGE BTC DOGE-BTC 0.00000156 0.00 % 0.0000016 0.00000155" [ref=e464] [cursor=pointer]:
+                    - cell [ref=e465]:
+                      - img [ref=e469]
+                    - cell "DOGE BTC DOGE-BTC" [ref=e471]:
+                      - generic [ref=e472]:
+                        - generic [ref=e473]:
+                          - img "DOGE" [ref=e474]
+                          - img "BTC" [ref=e475]
+                        - text: DOGE-BTC
+                    - cell "0.00000156" [ref=e476]
+                    - cell "0.00 %" [ref=e477]:
+                      - generic [ref=e478]:
+                        - img [ref=e480]
+                        - generic [ref=e482]: "0.00"
+                        - generic [ref=e483]: "%"
+                    - cell "0.0000016" [ref=e484]:
+                      - generic [ref=e486]: "0.0000016"
+                    - cell "0.00000155" [ref=e487]:
+                      - generic [ref=e489]: "0.00000155"
+                    - cell [ref=e490]:
+                      - region [ref=e492]:
+                        - img [ref=e493]
+                  - row "DOT BTC DOT-BTC 0.00002332 0.69 % 0.00002385 0.00002308" [ref=e500] [cursor=pointer]:
+                    - cell [ref=e501]:
+                      - img [ref=e505]
+                    - cell "DOT BTC DOT-BTC" [ref=e507]:
+                      - generic [ref=e508]:
+                        - generic [ref=e509]:
+                          - img "DOT" [ref=e510]
+                          - img "BTC" [ref=e511]
+                        - text: DOT-BTC
+                    - cell "0.00002332" [ref=e512]
+                    - cell "0.69 %" [ref=e513]:
+                      - generic [ref=e514]:
+                        - img [ref=e516]
+                        - generic [ref=e518]: "0.69"
+                        - generic [ref=e519]: "%"
+                    - cell "0.00002385" [ref=e520]:
+                      - generic [ref=e522]: "0.00002385"
+                    - cell "0.00002308" [ref=e523]:
+                      - generic [ref=e525]: "0.00002308"
+                    - cell [ref=e526]:
+                      - region [ref=e528]:
+                        - img [ref=e529]
+                  - row "ETH BTC ETH-BTC 0.034425 0.76 % 0.03467 0.034038" [ref=e536] [cursor=pointer]:
+                    - cell [ref=e537]:
+                      - img [ref=e541]
+                    - cell "ETH BTC ETH-BTC" [ref=e543]:
+                      - generic [ref=e544]:
+                        - generic [ref=e545]:
+                          - img "ETH" [ref=e546]
+                          - img "BTC" [ref=e547]
+                        - text: ETH-BTC
+                    - cell "0.034425" [ref=e548]
+                    - cell "0.76 %" [ref=e549]:
+                      - generic [ref=e550]:
+                        - img [ref=e552]
+                        - generic [ref=e554]: "0.76"
+                        - generic [ref=e555]: "%"
+                    - cell "0.03467" [ref=e556]:
+                      - generic [ref=e558]: "0.03467"
+                    - cell "0.034038" [ref=e559]:
+                      - generic [ref=e561]: "0.034038"
+                    - cell [ref=e562]:
+                      - region [ref=e564]:
+                        - img [ref=e565]
+                  - row [ref=e572]:
+                    - cell [ref=e573]
+              - button "Show More" [ref=e575] [cursor=pointer]:
+                - generic [ref=e576]: Show More
+                - img [ref=e578]
+          - generic [ref=e580]:
+            - generic [ref=e582]:
+              - heading "Pay Trading Fees with MBG" [level=5] [ref=e583]
+              - paragraph [ref=e584]: Instead of paying trading fees in base or quote currency, pay an equivalent amount with MBG.
+              - generic [ref=e585] [cursor=pointer]:
+                - text: Learn More
+                - img [ref=e587]
+            - generic [ref=e590]:
+              - heading "Market Sentiment" [level=4] [ref=e591]
+              - generic [ref=e592]:
+                - img [ref=e593]
+                - generic [ref=e607]:
+                  - generic [ref=e608]: "22"
+                  - generic [ref=e609]: Extreme Fear Index
+            - generic [ref=e610]:
+              - generic [ref=e613]:
+                - button "Top Gainers" [ref=e614] [cursor=pointer]:
+                  - generic [ref=e615]: Top Gainers
+                - button "Top Losers" [ref=e616] [cursor=pointer]:
+                  - generic [ref=e617]: Top Losers
+              - table [ref=e623]:
+                - rowgroup:
+                  - row
+                - rowgroup [ref=e624]:
+                  - row "SHIB Shiba Inu SHIB 0.93% $ 0" [ref=e625]:
+                    - cell "SHIB Shiba Inu SHIB" [ref=e626]:
+                      - generic [ref=e628]:
+                        - img "SHIB" [ref=e629]
+                        - generic [ref=e630]:
+                          - generic [ref=e631]: Shiba Inu
+                          - generic [ref=e632]: SHIB
+                    - cell "0.93%" [ref=e633]:
+                      - generic [ref=e635]:
+                        - img [ref=e637]
+                        - generic [ref=e639]: 0.93%
+                    - cell "$ 0" [ref=e640]
+                  - row "USDC USDC USDC 0.01% $ 1.001" [ref=e641]:
+                    - cell "USDC USDC USDC" [ref=e642]:
+                      - generic [ref=e644]:
+                        - img "USDC" [ref=e645]
+                        - generic [ref=e646]:
+                          - generic [ref=e647]: USDC
+                          - generic [ref=e648]: USDC
+                    - cell "0.01%" [ref=e649]:
+                      - generic [ref=e651]:
+                        - img [ref=e653]
+                        - generic [ref=e655]: 0.01%
+                    - cell "$ 1.001" [ref=e656]
+                  - row "USDT Tether USDT 0% $ 1.001" [ref=e657]:
+                    - cell "USDT Tether USDT" [ref=e658]:
+                      - generic [ref=e660]:
+                        - img "USDT" [ref=e661]
+                        - generic [ref=e662]:
+                          - generic [ref=e663]: Tether
+                          - generic [ref=e664]: USDT
+                    - cell "0%" [ref=e665]:
+                      - generic [ref=e667]:
+                        - img [ref=e669]
+                        - generic [ref=e671]: 0%
+                    - cell "$ 1.001" [ref=e672]
+                  - row "DAI Dai DAI 0.01% $ 1" [ref=e673]:
+                    - cell "DAI Dai DAI" [ref=e674]:
+                      - generic [ref=e676]:
+                        - img "DAI" [ref=e677]
+                        - generic [ref=e678]:
+                          - generic [ref=e679]: Dai
+                          - generic [ref=e680]: DAI
+                    - cell "0.01%" [ref=e681]:
+                      - generic [ref=e683]:
+                        - img [ref=e685]
+                        - generic [ref=e687]: 0.01%
+                    - cell "$ 1" [ref=e688]
+                  - row "AVAX Avalanche AVAX 0.1% $ 13.52" [ref=e689]:
+                    - cell "AVAX Avalanche AVAX" [ref=e690]:
+                      - generic [ref=e692]:
+                        - img "AVAX" [ref=e693]
+                        - generic [ref=e694]:
+                          - generic [ref=e695]: Avalanche
+                          - generic [ref=e696]: AVAX
+                    - cell "0.1%" [ref=e697]:
+                      - generic [ref=e699]:
+                        - img [ref=e701]
+                        - generic [ref=e703]: 0.1%
+                    - cell "$ 13.52" [ref=e704]
+      - generic [ref=e705]:
+        - heading "Investment Opportunities" [level=1] [ref=e706]
+        - generic [ref=e707]:
+          - generic [ref=e708]:
+            - generic [ref=e709]:
+              - generic [ref=e710]:
+                - generic [ref=e711]:
+                  - img "title" [ref=e713]
+                  - generic [ref=e714]: Backed by $29B in Real Assets Across MultiBank Group's 4 Pillars
+                - link "Buy Now" [ref=e715] [cursor=pointer]:
+                  - /url: /trade/MBG_USDT
+                  - generic [ref=e716]: Buy Now
+                  - img [ref=e718]
+              - img "icon" [ref=e721]
+            - img "bg" [ref=e722]
+          - generic [ref=e723]:
+            - generic [ref=e724]:
+              - generic [ref=e725]:
+                - generic [ref=e726]:
+                  - img "title" [ref=e728]
+                  - generic [ref=e729]: Invest in tokenized Real World Assets
+                - generic [ref=e730]: Coming Soon
+              - img "icon" [ref=e732]
+            - img "bg" [ref=e733]
+      - generic [ref=e734]:
+        - heading "Quick Access Tools" [level=1] [ref=e735]
+        - generic [ref=e736]:
+          - generic [ref=e737]:
+            - generic [ref=e738]:
+              - heading "Convert Your Assets" [level=4] [ref=e739]
+              - generic [ref=e740]: Easily convert one cryptocurrency to another, with no fees.
+            - button "Convert" [ref=e741] [cursor=pointer]:
+              - generic [ref=e742]: Convert
+          - generic [ref=e743]:
+            - img [ref=e745] [cursor=pointer]
+            - generic [ref=e747]:
+              - heading "Quick Buy Crypto" [level=4] [ref=e748]
+              - generic [ref=e749]: Buy Crypto Instantly using your credit or debit card.
+            - button "Instant Buy" [ref=e750] [cursor=pointer]:
+              - generic [ref=e751]: Instant Buy
+          - generic [ref=e752]:
+            - img [ref=e754] [cursor=pointer]
+            - generic [ref=e756]:
+              - heading "Quick Sell Your Assets" [level=4] [ref=e757]
+              - generic [ref=e758]: Panic Sell is a powerful tool that allows you to sell all your crypto assets in just one click.
+            - button "Panic Sell" [ref=e759] [cursor=pointer]:
+              - generic [ref=e760]: Panic Sell
+      - generic [ref=e761]:
+        - generic [ref=e762]:
+          - heading "Trade on the Go" [level=1] [ref=e763]
+          - generic [ref=e764]:
+            - generic [ref=e765]:
+              - generic [ref=e766]:
+                - generic [ref=e767]: Download MultiBank.io App
+                - paragraph [ref=e768]: Stay updated on recent prices using the mobile app.
+                - generic [ref=e769]:
+                  - link "app-store Available on App Store" [ref=e770] [cursor=pointer]:
+                    - /url: https://apps.apple.com/ae/app/multibank-io-buy-btc-crypto/id1592119946
+                    - generic [ref=e771]:
+                      - img "app-store" [ref=e772]
+                      - generic [ref=e773]:
+                        - paragraph [ref=e774]: Available on
+                        - heading "App Store" [level=3] [ref=e775]
+                  - link "google-play Available on Google Play" [ref=e776] [cursor=pointer]:
+                    - /url: https://play.google.com/store/apps/details?id=com.multibank.app&pli=1
+                    - generic [ref=e777]:
+                      - img "google-play" [ref=e778]
+                      - generic [ref=e779]:
+                        - paragraph [ref=e780]: Available on
+                        - heading "Google Play" [level=3] [ref=e781]
+              - generic [ref=e782]:
+                - img "qr-code" [ref=e783]
+                - generic [ref=e784]:
+                  - paragraph [ref=e785]: Scan now to download
+                  - paragraph [ref=e786]: iOS & Android
+            - img "bg" [ref=e787]
+        - generic [ref=e788]:
+          - heading "Market News" [level=1] [ref=e789]
+          - generic [ref=e794]:
+            - generic [ref=e795]:
+              - generic [ref=e796]: Top stories
+              - generic [ref=e797]: Dec 09, 2025
+            - generic [ref=e798]:
+              - generic [ref=e801] [cursor=pointer]:
+                - generic [ref=e802]: Bernie Moreno Says Crypto Bill Talks 'Frustrating' But Opposes Settling For 'Bad Deal' To 'Placate People' Who Don't Understand
+                - generic [ref=e803]:
+                  - generic [ref=e804]: Dec 09, 2025
+                  - img [ref=e806]
+                  - generic [ref=e808]: Aniket Verma
+              - generic [ref=e812] [cursor=pointer]:
+                - generic [ref=e813]: Brian Armstrong Says US Entering 'Golden Age For Freedom' – Coinbase CEO Highlights Opportunity To 'Update' Financial System With Crypto
+                - generic [ref=e814]:
+                  - generic [ref=e815]: Dec 09, 2025
+                  - img [ref=e817]
+                  - generic [ref=e819]: Aniket Verma
+              - generic [ref=e823] [cursor=pointer]:
+                - generic [ref=e824]: Bitcoin, Ethereum And Dogecoin Erased Their 2025 Gains, But This Privacy-Focused Coin Is This Year's Best Performing Crypto With Over 600% Returns
+                - generic [ref=e825]:
+                  - generic [ref=e826]: Dec 09, 2025
+                  - img [ref=e828]
+                  - generic [ref=e830]: Aniket Verma
+              - generic [ref=e834] [cursor=pointer]:
+                - generic [ref=e835]: "Jamie Dimon Says Blockchain Is 'Real' And Becoming More Effective And Efficient: JPMorgan Ready To Tap In To The Technology, Says CEO"
+                - generic [ref=e836]:
+                  - generic [ref=e837]: Dec 09, 2025
+                  - img [ref=e839]
+                  - generic [ref=e841]: Aniket Verma
+              - generic [ref=e845] [cursor=pointer]:
+                - generic [ref=e846]: Anthony Scaramucci Praises Michael Saylor's 'Really Smart' Approach That Will 'Strengthen' Bitcoin-Focused Strategy's Balance Sheet
+                - generic [ref=e847]:
+                  - generic [ref=e848]: Dec 08, 2025
+                  - img [ref=e850]
+                  - generic [ref=e852]: Aniket Verma
+              - generic [ref=e856] [cursor=pointer]:
+                - generic [ref=e857]: "Bitcoin, Ethereum, XRP Hold Steady, Dogecoin Gains Amid Focus On Fed's Interest Rate Moves: Analyst Sees 'Classic Sell The News Type Of Correction'"
+                - generic [ref=e858]:
+                  - generic [ref=e859]: Dec 08, 2025
+                  - img [ref=e861]
+                  - generic [ref=e863]: Aniket Verma
+              - generic [ref=e867] [cursor=pointer]:
+                - generic [ref=e868]: XRP ETFs Are Booming As Ethereum Funds Bleed — What's Driving The Split?
+                - generic [ref=e869]:
+                  - generic [ref=e870]: Dec 08, 2025
+                  - img [ref=e872]
+                  - generic [ref=e874]: Chandrima Sanyal
+              - generic [ref=e878] [cursor=pointer]:
+                - generic [ref=e879]: Bitcoin's New 2026 Target Is $150,000, Bernstein Says
+                - generic [ref=e880]:
+                  - generic [ref=e881]: Dec 08, 2025
+                  - img [ref=e883]
+                  - generic [ref=e885]: Parshwa Turakhiya
+              - generic [ref=e889] [cursor=pointer]:
+                - generic [ref=e890]: Bitcoin Breaks Below $90,000 As Ethereum, XRP, Dogecoin Turn Cautious Before FOMC
+                - generic [ref=e891]:
+                  - generic [ref=e892]: Dec 08, 2025
+                  - img [ref=e894]
+                  - generic [ref=e896]: Khyathi Dalal
+              - generic [ref=e900] [cursor=pointer]:
+                - generic [ref=e901]: Solana Leads In Adoption, But ADA's 5% Spike Steals The Show
+                - generic [ref=e902]:
+                  - generic [ref=e903]: Dec 08, 2025
+                  - img [ref=e905]
+                  - generic [ref=e907]: Parshwa Turakhiya
+              - generic [ref=e911] [cursor=pointer]:
+                - generic [ref=e912]: IRS Rule Changes In 2026 Bitcoin, Ethereum, XRP Traders Need To Know About
+                - generic [ref=e913]:
+                  - generic [ref=e914]: Dec 08, 2025
+                  - img [ref=e916]
+                  - generic [ref=e918]: Khyathi Dalal
+              - generic [ref=e922] [cursor=pointer]:
+                - generic [ref=e923]: December 10th Fed Decision Could Make Or Break Bitcoin's $100K Dreams
+                - generic [ref=e924]:
+                  - generic [ref=e925]: Dec 08, 2025
+                  - img [ref=e927]
+                  - generic [ref=e929]: Hillary Remy
+              - generic [ref=e933] [cursor=pointer]:
+                - generic [ref=e934]: BitMine Adds 138,000 ETH, But BMNR Still Down 60% From The Highs
+                - generic [ref=e935]:
+                  - generic [ref=e936]: Dec 08, 2025
+                  - img [ref=e938]
+                  - generic [ref=e940]: Parshwa Turakhiya
+              - generic [ref=e944] [cursor=pointer]:
+                - generic [ref=e945]: Strategy Buys Biggest BTC Stack In 5 Months—But MSTR Can't Catch A Break
+                - generic [ref=e946]:
+                  - generic [ref=e947]: Dec 08, 2025
+                  - img [ref=e949]
+                  - generic [ref=e951]: Parshwa Turakhiya
+              - generic [ref=e955] [cursor=pointer]:
+                - generic [ref=e956]: Robinhood Adds XRP, Dogecoin, Solana Trading Pairs For European Markets
+                - generic [ref=e957]:
+                  - generic [ref=e958]: Dec 08, 2025
+                  - img [ref=e960]
+                  - generic [ref=e962]: Khyathi Dalal
+      - generic [ref=e966]:
+        - button [ref=e967] [cursor=pointer]:
+          - img [ref=e969]
+        - generic [ref=e971]:
+          - generic [ref=e973]:
+            - generic [ref=e976]:
+              - generic [ref=e977]:
+                - generic [ref=e978]: Use Instant Buy to get your first Crypto with your card!
+                - generic [ref=e979] [cursor=pointer]:
+                  - generic [ref=e980]: Buy Crypto
+                  - img [ref=e982]
+              - img [ref=e984]
+            - generic [ref=e987]:
+              - generic [ref=e988]:
+                - generic [ref=e989]: Deposit using Card or Wire Transfer
+                - generic [ref=e990] [cursor=pointer]:
+                  - generic [ref=e991]: Deposit
+                  - img [ref=e993]
+              - img [ref=e995]
+            - generic [ref=e998]:
+              - generic [ref=e999]:
+                - generic [ref=e1000]:
+                  - text: Contact our
+                  - generic [ref=e1001]: 24/7 Customer Support
+                  - text: for any inquiries
+                - generic [ref=e1002] [cursor=pointer]:
+                  - generic [ref=e1003]: Contact support
+                  - img [ref=e1005]
+              - img [ref=e1007]
+            - generic [ref=e1010]:
+              - generic [ref=e1011]:
+                - generic [ref=e1012]:
+                  - text: Use Instant Buy to get your
+                  - text: first Crypto with your card!
+                - generic [ref=e1013] [cursor=pointer]:
+                  - generic [ref=e1014]: Buy Crypto
+                  - img [ref=e1016]
+              - img "Banner image" [ref=e1018]
+            - generic [ref=e1021]:
+              - generic [ref=e1022]:
+                - generic [ref=e1023]: Deposit using Card or Wire Transfer
+                - generic [ref=e1024] [cursor=pointer]:
+                  - generic [ref=e1025]: Deposit
+                  - img [ref=e1027]
+              - img [ref=e1029]
+            - generic [ref=e1032]:
+              - generic [ref=e1033]:
+                - generic [ref=e1034]:
+                  - text: Contact our
+                  - generic [ref=e1035]: 24/7 Customer Support
+                  - text: for any inquiries
+                - generic [ref=e1036] [cursor=pointer]:
+                  - generic [ref=e1037]: Contact support
+                  - img [ref=e1039]
+              - img [ref=e1041]
+            - generic [ref=e1044]:
+              - generic [ref=e1045]:
+                - generic [ref=e1046]: Use Instant Buy to get your first Crypto with your card!
+                - generic [ref=e1047] [cursor=pointer]:
+                  - generic [ref=e1048]: Buy Crypto
+                  - img [ref=e1050]
+              - img [ref=e1052]
+            - generic [ref=e1055]:
+              - generic [ref=e1056]:
+                - generic [ref=e1057]: Deposit using Card or Wire Transfer
+                - generic [ref=e1058] [cursor=pointer]:
+                  - generic [ref=e1059]: Deposit
+                  - img [ref=e1061]
+              - img [ref=e1063]
+            - generic [ref=e1066]:
+              - generic [ref=e1067]:
+                - generic [ref=e1068]:
+                  - text: Contact our
+                  - generic [ref=e1069]: 24/7 Customer Support
+                  - text: for any inquiries
+                - generic [ref=e1070] [cursor=pointer]:
+                  - generic [ref=e1071]: Contact support
+                  - img [ref=e1073]
+              - img [ref=e1075]
+          - list [ref=e1076]:
+            - listitem [ref=e1077]:
+              - img [ref=e1080] [cursor=pointer]
+            - listitem [ref=e1082]:
+              - img [ref=e1085] [cursor=pointer]
+            - listitem [ref=e1087]:
+              - img [ref=e1090] [cursor=pointer]
+        - button [ref=e1092] [cursor=pointer]:
+          - img [ref=e1094]
+  - alert [ref=e1096]
+  - generic:
+    - generic:
+      - menu:
+        - menuitem: Legacy
+        - menuitem: DeFi
+        - menuitem: Stablecoin
+  - iframe [ref=e1098]:
+    - main [ref=f7e2]:
+      - button "Open LiveChat chat widget" [ref=f7e6] [cursor=pointer]:
+        - img [ref=f7e8]
+```

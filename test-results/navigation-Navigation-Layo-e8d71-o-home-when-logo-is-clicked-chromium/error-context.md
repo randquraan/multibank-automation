@@ -1,0 +1,160 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - link [ref=e7] [cursor=pointer]:
+          - /url: https://trade.multibank.io/
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - link "Dashboard" [ref=e10] [cursor=pointer]:
+              - /url: /
+            - link "Markets" [active] [ref=e11] [cursor=pointer]:
+              - /url: /markets
+            - generic [ref=e15] [cursor=pointer]:
+              - text: Trade
+              - img [ref=e17]
+            - generic [ref=e22] [cursor=pointer]:
+              - text: More
+              - img [ref=e24]
+          - generic [ref=e26]:
+            - generic [ref=e27]:
+              - link "Log In" [ref=e28] [cursor=pointer]:
+                - /url: /login
+                - generic [ref=e29]: Log In
+              - link "Sign Up" [ref=e30] [cursor=pointer]:
+                - /url: /register
+                - generic [ref=e31]: Sign Up
+            - generic [ref=e37] [cursor=pointer]:
+              - img [ref=e39]
+              - text: EN
+              - img [ref=e42]
+    - generic [ref=e45]:
+      - generic [ref=e46]:
+        - heading "Trending assets" [level=1] [ref=e47]
+        - button [ref=e163] [cursor=pointer]:
+          - img [ref=e165]
+      - generic [ref=e167]:
+        - generic [ref=e169]:
+          - tablist [ref=e171]:
+            - tab "Favorites" [ref=e172] [cursor=pointer]:
+              - generic [ref=e173]: Favorites
+              - img [ref=e175]
+            - tab "All" [selected] [ref=e177] [cursor=pointer]:
+              - generic [ref=e178]: All
+            - tab "Top Gainers" [ref=e179] [cursor=pointer]:
+              - generic [ref=e180]: Top Gainers
+            - tab "Top Losers" [ref=e181] [cursor=pointer]:
+              - generic [ref=e182]: Top Losers
+            - tab "Top Volume" [ref=e183] [cursor=pointer]:
+              - generic [ref=e184]: Top Volume
+          - button [ref=e186] [cursor=pointer]:
+            - img [ref=e188]
+        - tabpanel "Favorites"
+        - table [ref=e194]:
+          - rowgroup [ref=e195]:
+            - row "Coin Name Price 1h % 7d % Market Cap Circulating Supply" [ref=e196]:
+              - columnheader "Coin Name" [ref=e197] [cursor=pointer]:
+                - generic [ref=e199]: Coin Name
+              - columnheader "Price" [ref=e200] [cursor=pointer]:
+                - generic [ref=e201]: Price
+              - columnheader "1h %" [ref=e202] [cursor=pointer]:
+                - generic [ref=e203]: 1h %
+              - columnheader "7d %" [ref=e204] [cursor=pointer]:
+                - generic [ref=e205]: 7d %
+              - columnheader "Market Cap" [ref=e206] [cursor=pointer]:
+                - generic [ref=e207]: Market Cap
+              - columnheader "Circulating Supply" [ref=e208] [cursor=pointer]:
+                - generic [ref=e209]: Circulating Supply
+          - rowgroup [ref=e210]:
+            - row [ref=e211]:
+              - cell [ref=e212]:
+                - img [ref=e215]
+              - cell [ref=e220]
+              - cell [ref=e222]
+              - cell [ref=e224]
+              - cell [ref=e226]
+              - cell [ref=e228]
+            - row [ref=e230]:
+              - cell [ref=e231]:
+                - img [ref=e234]
+              - cell [ref=e239]
+              - cell [ref=e241]
+              - cell [ref=e243]
+              - cell [ref=e245]
+              - cell [ref=e247]
+            - row [ref=e249]:
+              - cell [ref=e250]:
+                - img [ref=e253]
+              - cell [ref=e258]
+              - cell [ref=e260]
+              - cell [ref=e262]
+              - cell [ref=e264]
+              - cell [ref=e266]
+            - row [ref=e268]:
+              - cell [ref=e269]:
+                - img [ref=e272]
+              - cell [ref=e277]
+              - cell [ref=e279]
+              - cell [ref=e281]
+              - cell [ref=e283]
+              - cell [ref=e285]
+            - row [ref=e287]:
+              - cell [ref=e288]:
+                - img [ref=e291]
+              - cell [ref=e296]
+              - cell [ref=e298]
+              - cell [ref=e300]
+              - cell [ref=e302]
+              - cell [ref=e304]
+            - row [ref=e306]:
+              - cell [ref=e307]:
+                - img [ref=e310]
+              - cell [ref=e315]
+              - cell [ref=e317]
+              - cell [ref=e319]
+              - cell [ref=e321]
+              - cell [ref=e323]
+            - row [ref=e325]:
+              - cell [ref=e326]:
+                - img [ref=e329]
+              - cell [ref=e334]
+              - cell [ref=e336]
+              - cell [ref=e338]
+              - cell [ref=e340]
+              - cell [ref=e342]
+            - row [ref=e344]:
+              - cell [ref=e345]:
+                - img [ref=e348]
+              - cell [ref=e353]
+              - cell [ref=e355]
+              - cell [ref=e357]
+              - cell [ref=e359]
+              - cell [ref=e361]
+            - row [ref=e363]:
+              - cell [ref=e364]:
+                - img [ref=e367]
+              - cell [ref=e372]
+              - cell [ref=e374]
+              - cell [ref=e376]
+              - cell [ref=e378]
+              - cell [ref=e380]
+            - row [ref=e382]:
+              - cell [ref=e383]:
+                - img [ref=e386]
+              - cell [ref=e391]
+              - cell [ref=e393]
+              - cell [ref=e395]
+              - cell [ref=e397]
+              - cell [ref=e399]
+        - tabpanel "Top Gainers"
+        - tabpanel "Top Losers"
+        - tabpanel "Top Volume"
+  - alert [ref=e401]: MultiBank.io - Markets
+  - iframe [ref=e403]:
+    - main [ref=f7e2]:
+      - button "Open LiveChat chat widget" [ref=f7e6] [cursor=pointer]:
+        - img [ref=f7e8]
+```

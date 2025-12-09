@@ -1,0 +1,57 @@
+{
+  "spotTrading": {
+    "heading": "Spot",
+    "categories": [
+      "Favorites",
+      "All"
+    ],
+    "requiredColumns": [
+      "Pair",
+      "Max Leverage",
+      "Short",
+      "Long",
+      "Charts",
+      "Change 24h"
+    ],
+    "description": "Spot trading section should display trading pairs with specific data columns"
+  },
+  "marketSentiment": {
+    "heading": "Market Sentiment",
+    "features": [
+      "Fear Index",
+      "Top Gainers",
+      "Top Losers"
+    ],
+    "description": "Market sentiment indicators that show market trends"
+  },
+  "investmentOpportunities": {
+    "heading": "Investment Opportunities",
+    "sections": [
+      {
+        "name": "MBG Token",
+        "description": "Backed by $29B in Real Assets Across MultiBank Group's 4 Pillars"
+      },
+      {
+        "name": "RWA",
+        "description": "Invest in tokenized Real World Assets"
+      }
+    ]
+  },
+  "quickAccessTools": {
+    "heading": "Quick Access Tools",
+    "tools": [
+      {
+        "name": "Convert Your Assets",
+        "description": "Easily convert one cryptocurrency to another, with no fees"
+      },
+      {
+        "name": "Quick Buy Crypto",
+        "description": "Buy Crypto Instantly using your credit or debit card"
+      },
+      {
+        "name": "Quick Sell Your Assets",
+        "description": "Panic Sell is a powerful tool that allows you to sell all your crypto assets in just one click"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2678 @@
+{
+  "config": {
+    "configFile": "/Users/ranalqur/multibank-automation/playwright.config.ts",
+    "rootDir": "/Users/ranalqur/multibank-automation/src/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 5
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/Users/ranalqur/multibank-automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 5
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/ranalqur/multibank-automation/src/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/ranalqur/multibank-automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 5
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/Users/ranalqur/multibank-automation/src/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/ranalqur/multibank-automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 5
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/Users/ranalqur/multibank-automation/src/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.57.0",
+    "workers": 5,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "content.spec.ts",
+      "file": "content.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Content Validation",
+          "file": "content.spec.ts",
+          "line": 14,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Download Section",
+              "file": "content.spec.ts",
+              "line": 22,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "should display download section",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7289,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Scroll to download section",
+                              "duration": 67
+                            },
+                            {
+                              "title": "Verify download section is visible",
+                              "duration": 193
+                            }
+                          ],
+                          "startTime": "2025-12-09T11:26:18.349Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "d74cd27346db6aa64657-77e86ffec01ed86929e9",
+                  "file": "content.spec.ts",
+                  "line": 23,
+                  "column": 9
+                },
+                {
+                  "title": "should display App Store button with correct link",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 1,
+                          "status": "passed",
+                          "duration": 7626,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Scroll to download section",
+                              "duration": 66
+                            },
+                            {
+                              "title": "Verify App Store button is visible",
+                              "duration": 19
+                            },
+                            {
+                              "title": "Verify App Store link is correct",
+                              "duration": 31
+                            }
+                          ],
+                          "startTime": "2025-12-09T11:26:18.350Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "d74cd27346db6aa64657-843e5e66a050097c119f",
+                  "file": "content.spec.ts",
+                  "line": 34,
+                  "column": 9
+                },
+                {
+                  "title": "should display Google Play button with correct link",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 2,
+                          "status": "passed",
+                          "duration": 7571,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Scroll to download section",
+                              "duration": 65
+                            },
+                            {
+                              "title": "Verify Google Play button is visible",
+                              "duration": 21
+                            },
+                            {
+                              "title": "Verify Google Play link is correct",
+                              "duration": 40
+                            }
+                          ],
+                          "startTime": "2025-12-09T11:26:18.336Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "d74cd27346db6aa64657-8f863939d91eccb885d4",
+                  "file": "content.spec.ts",
+                  "line": 52,
+                  "column": 9
+                },
+                {
+                  "title": "should verify download links are not broken",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 3,
+                          "parallelIndex": 3,
+                          "status": "passed",
+                          "duration": 7707,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Scroll to download section",
+                              "duration": 683
+                            },
+                            {
+                              "title": "Get App Store link",
+                              "duration": 70
+                            },
+                            {
+                              "title": "Get Google Play link",
+                              "duration": 29
+                            }
+                          ],
+                          "startTime": "2025-12-09T11:26:18.335Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "d74cd27346db6aa64657-051cfd3241a769931e95",
+                  "file": "content.spec.ts",
+                  "line": 70,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Marketing Banners",
+              "file": "content.spec.ts",
+              "line": 89,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "should display marketing banners at page bottom",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 4,
+                          "parallelIndex": 4,
+                          "status": "passed",
+                          "duration": 7621,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Scroll to marketing banners",
+                              "duration": 109
+                            },
+                            {
+                              "title": "Verify marketing banners are visible",
+                              "duration": 201
+                            }
+                          ],
+                          "startTime": "2025-12-09T11:26:18.335Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "d74cd27346db6aa64657-1bdadf04cd974b084a07",
+                  "file": "content.spec.ts",
+                  "line": 90,
+                  "column": 9
+                },
+                {
+                  "title": "should display minimum number of marketing banners",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4447,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Scroll to marketing banners",
+                              "duration": 205
+                            },
+                            {
+                              "title": "Verify banner count meets minimum requirement",
+                              "duration": 7
+                            }
+                          ],
+                          "startTime": "2025-12-09T11:26:26.113Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "d74cd27346db6aa64657-6da1a2dfe2819ff9979b",
+                  "file": "content.spec.ts",
+                  "line": 101,
+                  "column": 9
+                },
+                {
+                  "title": "should verify marketing banners are positioned at bottom of page",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 2,
+                          "status": "passed",
+                          "duration": 4697,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Scroll to page bottom",
+                              "duration": 1013
+                            },
+                            {
+                              "title": "Verify banners are visible after scrolling to bottom",
+                              "duration": 14
+                            }
+                          ],
+                          "startTime": "2025-12-09T11:26:26.413Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "d74cd27346db6aa64657-5558e25b7ce37d82d165",
+                  "file": "content.spec.ts",
+                  "line": 114,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Page Content Sections",
+              "file": "content.spec.ts",
+              "line": 129,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "should display all major content sections on homepage",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 1,
+                          "status": "passed",
+                          "duration": 3828,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Verify Spot Trading section",
+                              "duration": 20
+                            },
+                            {
+                              "title": "Verify Market Sentiment section",
+                              "duration": 6
+                            },
+                            {
+                              "title": "Verify Investment Opportunities section",
+                              "duration": 6
+                            },
+                            {
+                              "title": "Verify Quick Access Tools section",
+                              "duration": 6
+                            },
+                            {
+                              "title": "Verify Download section",
+                              "duration": 28
+                            },
+                            {
+                              "title": "Verify Market News section",
+                              "duration": 10
+                            }
+                          ],
+                          "startTime": "2025-12-09T11:26:26.440Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "d74cd27346db6aa64657-e107df35c200dd469b17",
+                  "file": "content.spec.ts",
+                  "line": 130,
+                  "column": 9
+                },
+                {
+                  "title": "should maintain content layout consistency across browsers",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 4,
+                          "parallelIndex": 4,
+                          "status": "passed",
+                          "duration": 12924,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Verify content after page reload",
+                              "duration": 2193
+                            },
+                            {
+                              "title": "Verify content after browser back/forward",
+                              "duration": 6325
+                            }
+                          ],
+                          "startTime": "2025-12-09T11:26:26.444Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "d74cd27346db6aa64657-5bc685882521bfa88d4e",
+                  "file": "content.spec.ts",
+                  "line": 163,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Investment Opportunities Section",
+              "file": "content.spec.ts",
+              "line": 185,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "should display MBG token information",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 3,
+                          "parallelIndex": 3,
+                          "status": "failed",
+                          "duration": 8571,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:189:27\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:187:7",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/tests/content.spec.ts",
+                              "column": 27,
+                              "line": 189
+                            },
+                            "snippet": "  187 |       await test.step('Verify MBG section is visible', async () => {\n  188 |         const isVisible = await homePage.isMBGSectionVisible();\n> 189 |         expect(isVisible).toBeTruthy();\n      |                           ^\n  190 |       });\n  191 |     });\n  192 |"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/Users/ranalqur/multibank-automation/src/tests/content.spec.ts",
+                                "column": 27,
+                                "line": 189
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  187 |       await test.step('Verify MBG section is visible', async () => {\n  188 |         const isVisible = await homePage.isMBGSectionVisible();\n> 189 |         expect(isVisible).toBeTruthy();\n      |                           ^\n  190 |       });\n  191 |     });\n  192 |\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:189:27\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:187:7"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Verify MBG section is visible",
+                              "duration": 5012,
+                              "error": {
+                                "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                                "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:189:27\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:187:7",
+                                "location": {
+                                  "file": "/Users/ranalqur/multibank-automation/src/tests/content.spec.ts",
+                                  "column": 27,
+                                  "line": 189
+                                },
+                                "snippet": "  187 |       await test.step('Verify MBG section is visible', async () => {\n  188 |         const isVisible = await homePage.isMBGSectionVisible();\n> 189 |         expect(isVisible).toBeTruthy();\n      |                           ^\n  190 |       });\n  191 |     });\n  192 |"
+                              }
+                            }
+                          ],
+                          "startTime": "2025-12-09T11:26:26.522Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/ranalqur/multibank-automation/test-results/content-Content-Validation-0aa27-splay-MBG-token-information-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/Users/ranalqur/multibank-automation/test-results/content-Content-Validation-0aa27-splay-MBG-token-information-chromium/video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/Users/ranalqur/multibank-automation/test-results/content-Content-Validation-0aa27-splay-MBG-token-information-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/Users/ranalqur/multibank-automation/test-results/content-Content-Validation-0aa27-splay-MBG-token-information-chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/Users/ranalqur/multibank-automation/src/tests/content.spec.ts",
+                            "column": 27,
+                            "line": 189
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "d74cd27346db6aa64657-7503ce6d36916e395fbd",
+                  "file": "content.spec.ts",
+                  "line": 186,
+                  "column": 9
+                },
+                {
+                  "title": "should display RWA (Real World Assets) information",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 1,
+                          "status": "failed",
+                          "duration": 9406,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:196:27\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:194:7",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/tests/content.spec.ts",
+                              "column": 27,
+                              "line": 196
+                            },
+                            "snippet": "  194 |       await test.step('Verify RWA section is visible', async () => {\n  195 |         const isVisible = await homePage.isRWASectionVisible();\n> 196 |         expect(isVisible).toBeTruthy();\n      |                           ^\n  197 |       });\n  198 |     });\n  199 |   });"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/Users/ranalqur/multibank-automation/src/tests/content.spec.ts",
+                                "column": 27,
+                                "line": 196
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  194 |       await test.step('Verify RWA section is visible', async () => {\n  195 |         const isVisible = await homePage.isRWASectionVisible();\n> 196 |         expect(isVisible).toBeTruthy();\n      |                           ^\n  197 |       });\n  198 |     });\n  199 |   });\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:196:27\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:194:7"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Verify RWA section is visible",
+                              "duration": 5015,
+                              "error": {
+                                "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                                "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:196:27\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:194:7",
+                                "location": {
+                                  "file": "/Users/ranalqur/multibank-automation/src/tests/content.spec.ts",
+                                  "column": 27,
+                                  "line": 196
+                                },
+                                "snippet": "  194 |       await test.step('Verify RWA section is visible', async () => {\n  195 |         const isVisible = await homePage.isRWASectionVisible();\n> 196 |         expect(isVisible).toBeTruthy();\n      |                           ^\n  197 |       });\n  198 |     });\n  199 |   });"
+                              }
+                            }
+                          ],
+                          "startTime": "2025-12-09T11:26:30.276Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/ranalqur/multibank-automation/test-results/content-Content-Validation-7684e-al-World-Assets-information-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/Users/ranalqur/multibank-automation/test-results/content-Content-Validation-7684e-al-World-Assets-information-chromium/video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/Users/ranalqur/multibank-automation/test-results/content-Content-Validation-7684e-al-World-Assets-information-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/Users/ranalqur/multibank-automation/test-results/content-Content-Validation-7684e-al-World-Assets-information-chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/Users/ranalqur/multibank-automation/src/tests/content.spec.ts",
+                            "column": 27,
+                            "line": 196
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "d74cd27346db6aa64657-9fd5831ece902bfea24c",
+                  "file": "content.spec.ts",
+                  "line": 193,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Mobile App Download Links Validation",
+              "file": "content.spec.ts",
+              "line": 201,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "should have valid external links for app downloads",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4104,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Navigate to download section",
+                              "duration": 41
+                            },
+                            {
+                              "title": "Verify App Store link format",
+                              "duration": 28
+                            },
+                            {
+                              "title": "Verify Google Play link format",
+                              "duration": 16
+                            },
+                            {
+                              "title": "Verify links open in new tab (have target attribute)",
+                              "duration": 37
+                            }
+                          ],
+                          "startTime": "2025-12-09T11:26:30.567Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "d74cd27346db6aa64657-725438776e9a5ef3dc64",
+                  "file": "content.spec.ts",
+                  "line": 202,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Content Accessibility",
+              "file": "content.spec.ts",
+              "line": 229,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "should have accessible download buttons",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 2,
+                          "status": "failed",
+                          "duration": 16220,
+                          "error": {
+                            "message": "TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('text=Trade on the Go')\u001b[22m\n",
+                            "stack": "TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('text=Trade on the Go')\u001b[22m\n\n    at HomePage.scrollIntoView (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:93:19)\n    at HomePage.scrollToDownloadSection (/Users/ranalqur/multibank-automation/src/pages/Homepage.ts:279:16)\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:232:24\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:231:18",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                              "column": 19,
+                              "line": 93
+                            },
+                            "snippet": "   at ../pages/BasePage.ts:93\n\n  91 |    */\n  92 |   async scrollIntoView(locator: Locator): Promise<void> {\n> 93 |     await locator.scrollIntoViewIfNeeded();\n     |                   ^\n  94 |   }\n  95 |\n  96 |   /**"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                                "column": 19,
+                                "line": 93
+                              },
+                              "message": "TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('text=Trade on the Go')\u001b[22m\n\n\n   at ../pages/BasePage.ts:93\n\n  91 |    */\n  92 |   async scrollIntoView(locator: Locator): Promise<void> {\n> 93 |     await locator.scrollIntoViewIfNeeded();\n     |                   ^\n  94 |   }\n  95 |\n  96 |   /**\n    at HomePage.scrollIntoView (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:93:19)\n    at HomePage.scrollToDownloadSection (/Users/ranalqur/multibank-automation/src/pages/Homepage.ts:279:16)\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:232:24\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:231:18"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Navigate to download section",
+                              "duration": 15010,
+                              "error": {
+                                "message": "TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('text=Trade on the Go')\u001b[22m\n",
+                                "stack": "TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('text=Trade on the Go')\u001b[22m\n\n    at HomePage.scrollIntoView (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:93:19)\n    at HomePage.scrollToDownloadSection (/Users/ranalqur/multibank-automation/src/pages/Homepage.ts:279:16)\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:232:24\n    at /Users/ranalqur/multibank-automation/src/tests/content.spec.ts:231:18",
+                                "location": {
+                                  "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                                  "column": 19,
+                                  "line": 93
+                                },
+                                "snippet": "   at ../pages/BasePage.ts:93\n\n  91 |    */\n  92 |   async scrollIntoView(locator: Locator): Promise<void> {\n> 93 |     await locator.scrollIntoViewIfNeeded();\n     |                   ^\n  94 |   }\n  95 |\n  96 |   /**"
+                              }
+                            }
+                          ],
+                          "startTime": "2025-12-09T11:26:31.117Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/ranalqur/multibank-automation/test-results/content-Content-Validation-99af0-accessible-download-buttons-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/Users/ranalqur/multibank-automation/test-results/content-Content-Validation-99af0-accessible-download-buttons-chromium/video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/Users/ranalqur/multibank-automation/test-results/content-Content-Validation-99af0-accessible-download-buttons-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/Users/ranalqur/multibank-automation/test-results/content-Content-Validation-99af0-accessible-download-buttons-chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                            "column": 19,
+                            "line": 93
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "d74cd27346db6aa64657-f9cfae33245aec31657a",
+                  "file": "content.spec.ts",
+                  "line": 230,
+                  "column": 9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "navigation.spec.ts",
+      "file": "navigation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Navigation & Layout",
+          "file": "navigation.spec.ts",
+          "line": 14,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should display logo in header",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 9895,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:25:25\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:23:5",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                          "column": 25,
+                          "line": 25
+                        },
+                        "snippet": "  23 |     await test.step('Verify logo is visible', async () => {\n  24 |       const isVisible = await navigationPage.isLogoVisible();\n> 25 |       expect(isVisible).toBeTruthy();\n     |                         ^\n  26 |     });\n  27 |   });\n  28 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                            "column": 25,
+                            "line": 25
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  23 |     await test.step('Verify logo is visible', async () => {\n  24 |       const isVisible = await navigationPage.isLogoVisible();\n> 25 |       expect(isVisible).toBeTruthy();\n     |                         ^\n  26 |     });\n  27 |   });\n  28 |\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:25:25\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:23:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Verify logo is visible",
+                          "duration": 5048,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:25:25\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:23:5",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                              "column": 25,
+                              "line": 25
+                            },
+                            "snippet": "  23 |     await test.step('Verify logo is visible', async () => {\n  24 |       const isVisible = await navigationPage.isLogoVisible();\n> 25 |       expect(isVisible).toBeTruthy();\n     |                         ^\n  26 |     });\n  27 |   });\n  28 |"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:26:34.681Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layout-should-display-logo-in-header-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layout-should-display-logo-in-header-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layout-should-display-logo-in-header-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layout-should-display-logo-in-header-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                        "column": 25,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5d2868f7d23420c27cca-2cc35ff265889ad15f78",
+              "file": "navigation.spec.ts",
+              "line": 22,
+              "column": 7
+            },
+            {
+              "title": "should display all main navigation menu items",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 9888,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:42:30\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:40:5",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                          "column": 30,
+                          "line": 42
+                        },
+                        "snippet": "  40 |     await test.step('Verify Trade dropdown', async () => {\n  41 |       const isTradeVisible = await navigationPage.isTradeDropdownVisible();\n> 42 |       expect(isTradeVisible).toBeTruthy();\n     |                              ^\n  43 |     });\n  44 |\n  45 |     await test.step('Verify Features dropdown', async () => {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                            "column": 30,
+                            "line": 42
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  40 |     await test.step('Verify Trade dropdown', async () => {\n  41 |       const isTradeVisible = await navigationPage.isTradeDropdownVisible();\n> 42 |       expect(isTradeVisible).toBeTruthy();\n     |                              ^\n  43 |     });\n  44 |\n  45 |     await test.step('Verify Features dropdown', async () => {\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:42:30\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:40:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Verify Dashboard link",
+                          "duration": 27
+                        },
+                        {
+                          "title": "Verify Markets link",
+                          "duration": 9
+                        },
+                        {
+                          "title": "Verify Trade dropdown",
+                          "duration": 5011,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:42:30\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:40:5",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                              "column": 30,
+                              "line": 42
+                            },
+                            "snippet": "  40 |     await test.step('Verify Trade dropdown', async () => {\n  41 |       const isTradeVisible = await navigationPage.isTradeDropdownVisible();\n> 42 |       expect(isTradeVisible).toBeTruthy();\n     |                              ^\n  43 |     });\n  44 |\n  45 |     await test.step('Verify Features dropdown', async () => {"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:26:35.593Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-ffa47--main-navigation-menu-items-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-ffa47--main-navigation-menu-items-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-ffa47--main-navigation-menu-items-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-ffa47--main-navigation-menu-items-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                        "column": 30,
+                        "line": 42
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5d2868f7d23420c27cca-74d72c659099f088bdff",
+              "file": "navigation.spec.ts",
+              "line": 29,
+              "column": 7
+            },
+            {
+              "title": "should verify navigation menu contains all expected items from test data",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "failed",
+                      "duration": 21358,
+                      "error": {
+                        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('nav a, nav button').filter({ hasText: /Dashboard|Markets|Trade|Features|About Us|Support/ }).first() to be visible\u001b[22m\n",
+                        "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('nav a, nav button').filter({ hasText: /Dashboard|Markets|Trade|Features|About Us|Support/ }).first() to be visible\u001b[22m\n\n    at NavigationPage.getAllTexts (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:70:27)\n    at NavigationPage.getAllNavigationMenuText (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:316:23)\n    at NavigationPage.verifyNavigationMenuContains (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:323:34)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:63:48\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:62:16",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                          "column": 27,
+                          "line": 70
+                        },
+                        "snippet": "   at ../pages/BasePage.ts:70\n\n  68 |    */\n  69 |   async getAllTexts(locator: Locator): Promise<string[]> {\n> 70 |     await locator.first().waitFor({ state: 'visible' });\n     |                           ^\n  71 |     return await locator.allTextContents();\n  72 |   }\n  73 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                            "column": 27,
+                            "line": 70
+                          },
+                          "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('nav a, nav button').filter({ hasText: /Dashboard|Markets|Trade|Features|About Us|Support/ }).first() to be visible\u001b[22m\n\n\n   at ../pages/BasePage.ts:70\n\n  68 |    */\n  69 |   async getAllTexts(locator: Locator): Promise<string[]> {\n> 70 |     await locator.first().waitFor({ state: 'visible' });\n     |                           ^\n  71 |     return await locator.allTextContents();\n  72 |   }\n  73 |\n    at NavigationPage.getAllTexts (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:70:27)\n    at NavigationPage.getAllNavigationMenuText (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:316:23)\n    at NavigationPage.verifyNavigationMenuContains (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:323:34)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:63:48\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:62:16"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Check all menu items are present",
+                          "duration": 15042,
+                          "error": {
+                            "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('nav a, nav button').filter({ hasText: /Dashboard|Markets|Trade|Features|About Us|Support/ }).first() to be visible\u001b[22m\n",
+                            "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('nav a, nav button').filter({ hasText: /Dashboard|Markets|Trade|Features|About Us|Support/ }).first() to be visible\u001b[22m\n\n    at NavigationPage.getAllTexts (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:70:27)\n    at NavigationPage.getAllNavigationMenuText (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:316:23)\n    at NavigationPage.verifyNavigationMenuContains (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:323:34)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:63:48\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:62:16",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                              "column": 27,
+                              "line": 70
+                            },
+                            "snippet": "   at ../pages/BasePage.ts:70\n\n  68 |    */\n  69 |   async getAllTexts(locator: Locator): Promise<string[]> {\n> 70 |     await locator.first().waitFor({ state: 'visible' });\n     |                           ^\n  71 |     return await locator.allTextContents();\n  72 |   }\n  73 |"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:26:39.379Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-6485f-pected-items-from-test-data-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-6485f-pected-items-from-test-data-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-6485f-pected-items-from-test-data-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-6485f-pected-items-from-test-data-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                        "column": 27,
+                        "line": 70
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5d2868f7d23420c27cca-6ae102d31cde931b1953",
+              "file": "navigation.spec.ts",
+              "line": 61,
+              "column": 7
+            },
+            {
+              "title": "should navigate to Markets page when Markets link is clicked",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 4980,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Click Markets link",
+                          "duration": 378
+                        },
+                        {
+                          "title": "Verify URL contains /markets",
+                          "duration": 3
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:26:40.545Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d2868f7d23420c27cca-fb48499b3a7fd08178d1",
+              "file": "navigation.spec.ts",
+              "line": 70,
+              "column": 7
+            },
+            {
+              "title": "should display Trade dropdown menu items on hover",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 20154,
+                      "error": {
+                        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"Trade\"), a:has-text(\"Trade\"), nav *:has-text(\"Trade\")').first() to be visible\u001b[22m\n",
+                        "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"Trade\"), a:has-text(\"Trade\"), nav *:has-text(\"Trade\")').first() to be visible\u001b[22m\n\n    at NavigationPage.hover (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:101:19)\n    at NavigationPage.hoverTradeDropdown (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:162:16)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:84:28\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:83:16",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                          "column": 19,
+                          "line": 101
+                        },
+                        "snippet": "   at ../pages/BasePage.ts:101\n\n   99 |    */\n  100 |   async hover(locator: Locator): Promise<void> {\n> 101 |     await locator.waitFor({ state: 'visible' });\n      |                   ^\n  102 |     await locator.hover();\n  103 |   }\n  104 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                            "column": 19,
+                            "line": 101
+                          },
+                          "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"Trade\"), a:has-text(\"Trade\"), nav *:has-text(\"Trade\")').first() to be visible\u001b[22m\n\n\n   at ../pages/BasePage.ts:101\n\n   99 |    */\n  100 |   async hover(locator: Locator): Promise<void> {\n> 101 |     await locator.waitFor({ state: 'visible' });\n      |                   ^\n  102 |     await locator.hover();\n  103 |   }\n  104 |\n    at NavigationPage.hover (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:101:19)\n    at NavigationPage.hoverTradeDropdown (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:162:16)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:84:28\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:83:16"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Hover over Trade dropdown",
+                          "duration": 15054,
+                          "error": {
+                            "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"Trade\"), a:has-text(\"Trade\"), nav *:has-text(\"Trade\")').first() to be visible\u001b[22m\n",
+                            "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"Trade\"), a:has-text(\"Trade\"), nav *:has-text(\"Trade\")').first() to be visible\u001b[22m\n\n    at NavigationPage.hover (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:101:19)\n    at NavigationPage.hoverTradeDropdown (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:162:16)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:84:28\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:83:16",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                              "column": 19,
+                              "line": 101
+                            },
+                            "snippet": "   at ../pages/BasePage.ts:101\n\n   99 |    */\n  100 |   async hover(locator: Locator): Promise<void> {\n> 101 |     await locator.waitFor({ state: 'visible' });\n      |                   ^\n  102 |     await locator.hover();\n  103 |   }\n  104 |"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:26:45.857Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-ed58b-ropdown-menu-items-on-hover-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-ed58b-ropdown-menu-items-on-hover-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-ed58b-ropdown-menu-items-on-hover-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-ed58b-ropdown-menu-items-on-hover-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                        "column": 19,
+                        "line": 101
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5d2868f7d23420c27cca-f53ea367ce34bc7419b1",
+              "file": "navigation.spec.ts",
+              "line": 82,
+              "column": 7
+            },
+            {
+              "title": "should display About Us dropdown menu items on hover",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 20295,
+                      "error": {
+                        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"About Us\"), a:has-text(\"About Us\"), nav *:has-text(\"About Us\")').first() to be visible\u001b[22m\n",
+                        "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"About Us\"), a:has-text(\"About Us\"), nav *:has-text(\"About Us\")').first() to be visible\u001b[22m\n\n    at NavigationPage.hover (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:101:19)\n    at NavigationPage.hoverAboutUsDropdown (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:246:16)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:105:28\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:104:16",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                          "column": 19,
+                          "line": 101
+                        },
+                        "snippet": "   at ../pages/BasePage.ts:101\n\n   99 |    */\n  100 |   async hover(locator: Locator): Promise<void> {\n> 101 |     await locator.waitFor({ state: 'visible' });\n      |                   ^\n  102 |     await locator.hover();\n  103 |   }\n  104 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                            "column": 19,
+                            "line": 101
+                          },
+                          "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"About Us\"), a:has-text(\"About Us\"), nav *:has-text(\"About Us\")').first() to be visible\u001b[22m\n\n\n   at ../pages/BasePage.ts:101\n\n   99 |    */\n  100 |   async hover(locator: Locator): Promise<void> {\n> 101 |     await locator.waitFor({ state: 'visible' });\n      |                   ^\n  102 |     await locator.hover();\n  103 |   }\n  104 |\n    at NavigationPage.hover (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:101:19)\n    at NavigationPage.hoverAboutUsDropdown (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:246:16)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:105:28\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:104:16"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Hover over About Us dropdown",
+                          "duration": 15069,
+                          "error": {
+                            "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"About Us\"), a:has-text(\"About Us\"), nav *:has-text(\"About Us\")').first() to be visible\u001b[22m\n",
+                            "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"About Us\"), a:has-text(\"About Us\"), nav *:has-text(\"About Us\")').first() to be visible\u001b[22m\n\n    at NavigationPage.hover (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:101:19)\n    at NavigationPage.hoverAboutUsDropdown (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:246:16)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:105:28\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:104:16",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                              "column": 19,
+                              "line": 101
+                            },
+                            "snippet": "   at ../pages/BasePage.ts:101\n\n   99 |    */\n  100 |   async hover(locator: Locator): Promise<void> {\n> 101 |     await locator.waitFor({ state: 'visible' });\n      |                   ^\n  102 |     await locator.hover();\n  103 |   }\n  104 |"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:26:45.692Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-f7643-ropdown-menu-items-on-hover-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-f7643-ropdown-menu-items-on-hover-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-f7643-ropdown-menu-items-on-hover-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-f7643-ropdown-menu-items-on-hover-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                        "column": 19,
+                        "line": 101
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5d2868f7d23420c27cca-902ef6baae3ab1cfc848",
+              "file": "navigation.spec.ts",
+              "line": 103,
+              "column": 7
+            },
+            {
+              "title": "should navigate to home when logo is clicked",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 20927,
+                      "error": {
+                        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('img[alt*=\"MultiBank\"], img[alt*=\"mb-logo\"], img[alt*=\"logo\"]').first() to be visible\u001b[22m\n",
+                        "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('img[alt*=\"MultiBank\"], img[alt*=\"mb-logo\"], img[alt*=\"logo\"]').first() to be visible\u001b[22m\n\n    at NavigationPage.safeClick (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:50:19)\n    at NavigationPage.clickLogo (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:88:16)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:121:28\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:120:16",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                          "column": 19,
+                          "line": 50
+                        },
+                        "snippet": "   at ../pages/BasePage.ts:50\n\n  48 |    */\n  49 |   async safeClick(locator: Locator): Promise<void> {\n> 50 |     await locator.waitFor({ state: 'visible' });\n     |                   ^\n  51 |     await locator.click();\n  52 |   }\n  53 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                            "column": 19,
+                            "line": 50
+                          },
+                          "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('img[alt*=\"MultiBank\"], img[alt*=\"mb-logo\"], img[alt*=\"logo\"]').first() to be visible\u001b[22m\n\n\n   at ../pages/BasePage.ts:50\n\n  48 |    */\n  49 |   async safeClick(locator: Locator): Promise<void> {\n> 50 |     await locator.waitFor({ state: 'visible' });\n     |                   ^\n  51 |     await locator.click();\n  52 |   }\n  53 |\n    at NavigationPage.safeClick (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:50:19)\n    at NavigationPage.clickLogo (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:88:16)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:121:28\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:120:16"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Navigate to Markets first",
+                          "duration": 415
+                        },
+                        {
+                          "title": "Click logo",
+                          "duration": 15282,
+                          "error": {
+                            "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('img[alt*=\"MultiBank\"], img[alt*=\"mb-logo\"], img[alt*=\"logo\"]').first() to be visible\u001b[22m\n",
+                            "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('img[alt*=\"MultiBank\"], img[alt*=\"mb-logo\"], img[alt*=\"logo\"]').first() to be visible\u001b[22m\n\n    at NavigationPage.safeClick (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:50:19)\n    at NavigationPage.clickLogo (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:88:16)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:121:28\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:120:16",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                              "column": 19,
+                              "line": 50
+                            },
+                            "snippet": "   at ../pages/BasePage.ts:50\n\n  48 |    */\n  49 |   async safeClick(locator: Locator): Promise<void> {\n> 50 |     await locator.waitFor({ state: 'visible' });\n     |                   ^\n  51 |     await locator.click();\n  52 |   }\n  53 |"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:26:46.562Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-e8d71-o-home-when-logo-is-clicked-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-e8d71-o-home-when-logo-is-clicked-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-e8d71-o-home-when-logo-is-clicked-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-e8d71-o-home-when-logo-is-clicked-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                        "column": 19,
+                        "line": 50
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5d2868f7d23420c27cca-011c280d9033297075d8",
+              "file": "navigation.spec.ts",
+              "line": 114,
+              "column": 7
+            },
+            {
+              "title": "should display language selector",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 10244,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:134:41\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:132:5",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                          "column": 41,
+                          "line": 134
+                        },
+                        "snippet": "  132 |     await test.step('Verify language selector is visible', async () => {\n  133 |       const isLanguageSelectorVisible = await navigationPage.isLanguageSelectorVisible();\n> 134 |       expect(isLanguageSelectorVisible).toBeTruthy();\n      |                                         ^\n  135 |     });\n  136 |   });\n  137 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                            "column": 41,
+                            "line": 134
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  132 |     await test.step('Verify language selector is visible', async () => {\n  133 |       const isLanguageSelectorVisible = await navigationPage.isLanguageSelectorVisible();\n> 134 |       expect(isLanguageSelectorVisible).toBeTruthy();\n      |                                         ^\n  135 |     });\n  136 |   });\n  137 |\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:134:41\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:132:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Verify language selector is visible",
+                          "duration": 5025,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:134:41\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:132:5",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                              "column": 41,
+                              "line": 134
+                            },
+                            "snippet": "  132 |     await test.step('Verify language selector is visible', async () => {\n  133 |       const isLanguageSelectorVisible = await navigationPage.isLanguageSelectorVisible();\n> 134 |       expect(isLanguageSelectorVisible).toBeTruthy();\n      |                                         ^\n  135 |     });\n  136 |   });\n  137 |"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:26:49.535Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-4d202-d-display-language-selector-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-4d202-d-display-language-selector-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-4d202-d-display-language-selector-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-4d202-d-display-language-selector-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                        "column": 41,
+                        "line": 134
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5d2868f7d23420c27cca-9c740eec54ea2ae56ced",
+              "file": "navigation.spec.ts",
+              "line": 131,
+              "column": 7
+            },
+            {
+              "title": "Trade dropdown items should be clickable and functional",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 23104,
+                      "error": {
+                        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"Trade\"), a:has-text(\"Trade\"), nav *:has-text(\"Trade\")').first() to be visible\u001b[22m\n",
+                        "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"Trade\"), a:has-text(\"Trade\"), nav *:has-text(\"Trade\")').first() to be visible\u001b[22m\n\n    at NavigationPage.hover (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:101:19)\n    at NavigationPage.hoverTradeDropdown (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:162:16)\n    at NavigationPage.clickSpotMenuItem (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:186:16)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:140:28\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:139:16",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                          "column": 19,
+                          "line": 101
+                        },
+                        "snippet": "   at ../pages/BasePage.ts:101\n\n   99 |    */\n  100 |   async hover(locator: Locator): Promise<void> {\n> 101 |     await locator.waitFor({ state: 'visible' });\n      |                   ^\n  102 |     await locator.hover();\n  103 |   }\n  104 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                            "column": 19,
+                            "line": 101
+                          },
+                          "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"Trade\"), a:has-text(\"Trade\"), nav *:has-text(\"Trade\")').first() to be visible\u001b[22m\n\n\n   at ../pages/BasePage.ts:101\n\n   99 |    */\n  100 |   async hover(locator: Locator): Promise<void> {\n> 101 |     await locator.waitFor({ state: 'visible' });\n      |                   ^\n  102 |     await locator.hover();\n  103 |   }\n  104 |\n    at NavigationPage.hover (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:101:19)\n    at NavigationPage.hoverTradeDropdown (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:162:16)\n    at NavigationPage.clickSpotMenuItem (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:186:16)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:140:28\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:139:16"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Click Spot from Trade dropdown",
+                          "duration": 15025,
+                          "error": {
+                            "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"Trade\"), a:has-text(\"Trade\"), nav *:has-text(\"Trade\")').first() to be visible\u001b[22m\n",
+                            "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"Trade\"), a:has-text(\"Trade\"), nav *:has-text(\"Trade\")').first() to be visible\u001b[22m\n\n    at NavigationPage.hover (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:101:19)\n    at NavigationPage.hoverTradeDropdown (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:162:16)\n    at NavigationPage.clickSpotMenuItem (/Users/ranalqur/multibank-automation/src/pages/NavigationPage.ts:186:16)\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:140:28\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:139:16",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                              "column": 19,
+                              "line": 101
+                            },
+                            "snippet": "   at ../pages/BasePage.ts:101\n\n   99 |    */\n  100 |   async hover(locator: Locator): Promise<void> {\n> 101 |     await locator.waitFor({ state: 'visible' });\n      |                   ^\n  102 |     await locator.hover();\n  103 |   }\n  104 |"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:27:01.185Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-03ad3-be-clickable-and-functional-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-03ad3-be-clickable-and-functional-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-03ad3-be-clickable-and-functional-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-03ad3-be-clickable-and-functional-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                        "column": 19,
+                        "line": 101
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5d2868f7d23420c27cca-cf5e462db6c67aa0bc4f",
+              "file": "navigation.spec.ts",
+              "line": 138,
+              "column": 7
+            },
+            {
+              "title": "should maintain navigation visibility across page scrolling",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 4,
+                      "status": "failed",
+                      "duration": 10629,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:159:30\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:157:5",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                          "column": 30,
+                          "line": 159
+                        },
+                        "snippet": "  157 |     await test.step('Verify navigation is still visible', async () => {\n  158 |       const isTradeVisible = await navigationPage.isTradeDropdownVisible();\n> 159 |       expect(isTradeVisible).toBeTruthy();\n      |                              ^\n  160 |     });\n  161 |   });\n  162 | });"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                            "column": 30,
+                            "line": 159
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  157 |     await test.step('Verify navigation is still visible', async () => {\n  158 |       const isTradeVisible = await navigationPage.isTradeDropdownVisible();\n> 159 |       expect(isTradeVisible).toBeTruthy();\n      |                              ^\n  160 |     });\n  161 |   });\n  162 | });\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:159:30\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:157:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Scroll down the page",
+                          "duration": 540
+                        },
+                        {
+                          "title": "Verify navigation is still visible",
+                          "duration": 5029,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:159:30\n    at /Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts:157:5",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                              "column": 30,
+                              "line": 159
+                            },
+                            "snippet": "  157 |     await test.step('Verify navigation is still visible', async () => {\n  158 |       const isTradeVisible = await navigationPage.isTradeDropdownVisible();\n> 159 |       expect(isTradeVisible).toBeTruthy();\n      |                              ^\n  160 |     });\n  161 |   });\n  162 | });"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:27:01.799Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-43c5b-ility-across-page-scrolling-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-43c5b-ility-across-page-scrolling-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-43c5b-ility-across-page-scrolling-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/navigation-Navigation-Layo-43c5b-ility-across-page-scrolling-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/tests/navigation.spec.ts",
+                        "column": 30,
+                        "line": 159
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5d2868f7d23420c27cca-b433598b637e183a4f8f",
+              "file": "navigation.spec.ts",
+              "line": 151,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "trading.spec.ts",
+      "file": "trading.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Trading Functionality",
+          "file": "trading.spec.ts",
+          "line": 15,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should display Spot trading section on homepage",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 21637,
+                      "error": {
+                        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('h1:has-text(\"Spot\"), h2:has-text(\"Spot\"), h3:has-text(\"Spot\")').first() to be visible\u001b[22m\n",
+                        "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('h1:has-text(\"Spot\"), h2:has-text(\"Spot\"), h3:has-text(\"Spot\")').first() to be visible\u001b[22m\n\n    at HomePage.getText (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:60:19)\n    at HomePage.getSpotHeadingText (/Users/ranalqur/multibank-automation/src/pages/Homepage.ts:93:23)\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:30:42\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:29:16",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                          "column": 19,
+                          "line": 60
+                        },
+                        "snippet": "   at ../pages/BasePage.ts:60\n\n  58 |    */\n  59 |   async getText(locator: Locator): Promise<string> {\n> 60 |     await locator.waitFor({ state: 'visible' });\n     |                   ^\n  61 |     return (await locator.textContent()) || '';\n  62 |   }\n  63 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                            "column": 19,
+                            "line": 60
+                          },
+                          "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('h1:has-text(\"Spot\"), h2:has-text(\"Spot\"), h3:has-text(\"Spot\")').first() to be visible\u001b[22m\n\n\n   at ../pages/BasePage.ts:60\n\n  58 |    */\n  59 |   async getText(locator: Locator): Promise<string> {\n> 60 |     await locator.waitFor({ state: 'visible' });\n     |                   ^\n  61 |     return (await locator.textContent()) || '';\n  62 |   }\n  63 |\n    at HomePage.getText (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:60:19)\n    at HomePage.getSpotHeadingText (/Users/ranalqur/multibank-automation/src/pages/Homepage.ts:93:23)\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:30:42\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:29:16"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Verify Spot trading section is visible",
+                          "duration": 75
+                        },
+                        {
+                          "title": "Verify Spot heading text",
+                          "duration": 15040,
+                          "error": {
+                            "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('h1:has-text(\"Spot\"), h2:has-text(\"Spot\"), h3:has-text(\"Spot\")').first() to be visible\u001b[22m\n",
+                            "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('h1:has-text(\"Spot\"), h2:has-text(\"Spot\"), h3:has-text(\"Spot\")').first() to be visible\u001b[22m\n\n    at HomePage.getText (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:60:19)\n    at HomePage.getSpotHeadingText (/Users/ranalqur/multibank-automation/src/pages/Homepage.ts:93:23)\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:30:42\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:29:16",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                              "column": 19,
+                              "line": 60
+                            },
+                            "snippet": "   at ../pages/BasePage.ts:60\n\n  58 |    */\n  59 |   async getText(locator: Locator): Promise<string> {\n> 60 |     await locator.waitFor({ state: 'visible' });\n     |                   ^\n  61 |     return (await locator.textContent()) || '';\n  62 |   }\n  63 |"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:27:07.246Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-2c3c2-trading-section-on-homepage-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-2c3c2-trading-section-on-homepage-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-2c3c2-trading-section-on-homepage-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-2c3c2-trading-section-on-homepage-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                        "column": 19,
+                        "line": 60
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97169f34212a27925e-806831e33ac4a2280179",
+              "file": "trading.spec.ts",
+              "line": 23,
+              "column": 7
+            },
+            {
+              "title": "should display trading pair categories (Favorites and All)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 10077,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:38:34\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:36:5",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                          "column": 34,
+                          "line": 38
+                        },
+                        "snippet": "  36 |     await test.step('Verify Favorites tab is visible', async () => {\n  37 |       const isFavoritesVisible = await homePage.isFavoritesTabVisible();\n> 38 |       expect(isFavoritesVisible).toBeTruthy();\n     |                                  ^\n  39 |     });\n  40 |\n  41 |     await test.step('Verify All tab is visible', async () => {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                            "column": 34,
+                            "line": 38
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  36 |     await test.step('Verify Favorites tab is visible', async () => {\n  37 |       const isFavoritesVisible = await homePage.isFavoritesTabVisible();\n> 38 |       expect(isFavoritesVisible).toBeTruthy();\n     |                                  ^\n  39 |     });\n  40 |\n  41 |     await test.step('Verify All tab is visible', async () => {\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:38:34\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:36:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Verify Favorites tab is visible",
+                          "duration": 5025,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:38:34\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:36:5",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                              "column": 34,
+                              "line": 38
+                            },
+                            "snippet": "  36 |     await test.step('Verify Favorites tab is visible', async () => {\n  37 |       const isFavoritesVisible = await homePage.isFavoritesTabVisible();\n> 38 |       expect(isFavoritesVisible).toBeTruthy();\n     |                                  ^\n  39 |     });\n  40 |\n  41 |     await test.step('Verify All tab is visible', async () => {"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:27:07.527Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-d32c2-tegories-Favorites-and-All--chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-d32c2-tegories-Favorites-and-All--chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-d32c2-tegories-Favorites-and-All--chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-d32c2-tegories-Favorites-and-All--chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                        "column": 34,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97169f34212a27925e-10da17253a241bb3da68",
+              "file": "trading.spec.ts",
+              "line": 35,
+              "column": 7
+            },
+            {
+              "title": "should display trading pairs table with correct structure",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 9946,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:50:30\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:48:5",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                          "column": 30,
+                          "line": 50
+                        },
+                        "snippet": "  48 |     await test.step('Verify trading pairs table is visible', async () => {\n  49 |       const isTableVisible = await homePage.isTradingPairsTableVisible();\n> 50 |       expect(isTableVisible).toBeTruthy();\n     |                              ^\n  51 |     });\n  52 |\n  53 |     await test.step('Verify table has all required columns', async () => {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                            "column": 30,
+                            "line": 50
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  48 |     await test.step('Verify trading pairs table is visible', async () => {\n  49 |       const isTableVisible = await homePage.isTradingPairsTableVisible();\n> 50 |       expect(isTableVisible).toBeTruthy();\n     |                              ^\n  51 |     });\n  52 |\n  53 |     await test.step('Verify table has all required columns', async () => {\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:50:30\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:48:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Verify trading pairs table is visible",
+                          "duration": 5023,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:50:30\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:48:5",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                              "column": 30,
+                              "line": 50
+                            },
+                            "snippet": "  48 |     await test.step('Verify trading pairs table is visible', async () => {\n  49 |       const isTableVisible = await homePage.isTradingPairsTableVisible();\n> 50 |       expect(isTableVisible).toBeTruthy();\n     |                              ^\n  51 |     });\n  52 |\n  53 |     await test.step('Verify table has all required columns', async () => {"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:27:08.579Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-883e0-able-with-correct-structure-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-883e0-able-with-correct-structure-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-883e0-able-with-correct-structure-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-883e0-able-with-correct-structure-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                        "column": 30,
+                        "line": 50
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97169f34212a27925e-5d3001bf51b3edf90fbe",
+              "file": "trading.spec.ts",
+              "line": 47,
+              "column": 7
+            },
+            {
+              "title": "should verify all required table headers are present",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 4,
+                      "status": "failed",
+                      "duration": 4835,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:76:27\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:69:5",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                          "column": 27,
+                          "line": 76
+                        },
+                        "snippet": "  74 |           header.toLowerCase().includes(requiredColumn.toLowerCase())\n  75 |         );\n> 76 |         expect(hasColumn).toBeTruthy();\n     |                           ^\n  77 |       }\n  78 |     });\n  79 |   });"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                            "column": 27,
+                            "line": 76
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  74 |           header.toLowerCase().includes(requiredColumn.toLowerCase())\n  75 |         );\n> 76 |         expect(hasColumn).toBeTruthy();\n     |                           ^\n  77 |       }\n  78 |     });\n  79 |   });\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:76:27\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:69:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Get table headers",
+                          "duration": 36
+                        },
+                        {
+                          "title": "Verify each required column exists",
+                          "duration": 27,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:76:27\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:69:5",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                              "column": 27,
+                              "line": 76
+                            },
+                            "snippet": "  74 |           header.toLowerCase().includes(requiredColumn.toLowerCase())\n  75 |         );\n> 76 |         expect(hasColumn).toBeTruthy();\n     |                           ^\n  77 |       }\n  78 |     });\n  79 |   });"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:27:13.698Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-cfe48-d-table-headers-are-present-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-cfe48-d-table-headers-are-present-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-cfe48-d-table-headers-are-present-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-cfe48-d-table-headers-are-present-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                        "column": 27,
+                        "line": 76
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97169f34212a27925e-36342268e787287a9d69",
+              "file": "trading.spec.ts",
+              "line": 61,
+              "column": 7
+            },
+            {
+              "title": "should display Market Sentiment section",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 16,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8084,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Verify Market Sentiment section is visible",
+                          "duration": 36
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:27:18.923Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fa97169f34212a27925e-9a7b82619f8ac74e500c",
+              "file": "trading.spec.ts",
+              "line": 81,
+              "column": 7
+            },
+            {
+              "title": "should display Investment Opportunities section",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 17,
+                      "parallelIndex": 4,
+                      "status": "failed",
+                      "duration": 10796,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:96:28\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:94:5",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                          "column": 28,
+                          "line": 96
+                        },
+                        "snippet": "  94 |     await test.step('Verify MBG Token section is visible', async () => {\n  95 |       const isMBGVisible = await homePage.isMBGSectionVisible();\n> 96 |       expect(isMBGVisible).toBeTruthy();\n     |                            ^\n  97 |     });\n  98 |\n  99 |     await test.step('Verify RWA section is visible', async () => {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                            "column": 28,
+                            "line": 96
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  94 |     await test.step('Verify MBG Token section is visible', async () => {\n  95 |       const isMBGVisible = await homePage.isMBGSectionVisible();\n> 96 |       expect(isMBGVisible).toBeTruthy();\n     |                            ^\n  97 |     });\n  98 |\n  99 |     await test.step('Verify RWA section is visible', async () => {\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:96:28\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:94:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Verify Investment Opportunities section is visible",
+                          "duration": 32
+                        },
+                        {
+                          "title": "Verify MBG Token section is visible",
+                          "duration": 5015,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:96:28\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:94:5",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                              "column": 28,
+                              "line": 96
+                            },
+                            "snippet": "  94 |     await test.step('Verify MBG Token section is visible', async () => {\n  95 |       const isMBGVisible = await homePage.isMBGSectionVisible();\n> 96 |       expect(isMBGVisible).toBeTruthy();\n     |                            ^\n  97 |     });\n  98 |\n  99 |     await test.step('Verify RWA section is visible', async () => {"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:27:19.576Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-7e999-tment-Opportunities-section-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-7e999-tment-Opportunities-section-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-7e999-tment-Opportunities-section-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-7e999-tment-Opportunities-section-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/tests/trading.spec.ts",
+                        "column": 28,
+                        "line": 96
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97169f34212a27925e-02306fdbca5bb26d4c32",
+              "file": "trading.spec.ts",
+              "line": 88,
+              "column": 7
+            },
+            {
+              "title": "should display Quick Access Tools section",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 18,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 5051,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Verify Quick Access Tools section is visible",
+                          "duration": 27
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:27:19.658Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fa97169f34212a27925e-895e7eddacd957ba39f3",
+              "file": "trading.spec.ts",
+              "line": 105,
+              "column": 7
+            },
+            {
+              "title": "should allow switching between Favorites and All tabs",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 18,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 19846,
+                      "error": {
+                        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"All\"), a:has-text(\"All\"), [role=\"tab\"]:has-text(\"All\")').first() to be visible\u001b[22m\n",
+                        "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"All\"), a:has-text(\"All\"), [role=\"tab\"]:has-text(\"All\")').first() to be visible\u001b[22m\n\n    at HomePage.safeClick (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:50:19)\n    at HomePage.clickAllTab (/Users/ranalqur/multibank-automation/src/pages/Homepage.ts:121:16)\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:114:22\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:113:16",
+                        "location": {
+                          "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                          "column": 19,
+                          "line": 50
+                        },
+                        "snippet": "   at ../pages/BasePage.ts:50\n\n  48 |    */\n  49 |   async safeClick(locator: Locator): Promise<void> {\n> 50 |     await locator.waitFor({ state: 'visible' });\n     |                   ^\n  51 |     await locator.click();\n  52 |   }\n  53 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                            "column": 19,
+                            "line": 50
+                          },
+                          "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"All\"), a:has-text(\"All\"), [role=\"tab\"]:has-text(\"All\")').first() to be visible\u001b[22m\n\n\n   at ../pages/BasePage.ts:50\n\n  48 |    */\n  49 |   async safeClick(locator: Locator): Promise<void> {\n> 50 |     await locator.waitFor({ state: 'visible' });\n     |                   ^\n  51 |     await locator.click();\n  52 |   }\n  53 |\n    at HomePage.safeClick (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:50:19)\n    at HomePage.clickAllTab (/Users/ranalqur/multibank-automation/src/pages/Homepage.ts:121:16)\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:114:22\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:113:16"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Click on All tab",
+                          "duration": 15053,
+                          "error": {
+                            "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"All\"), a:has-text(\"All\"), [role=\"tab\"]:has-text(\"All\")').first() to be visible\u001b[22m\n",
+                            "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\"All\"), a:has-text(\"All\"), [role=\"tab\"]:has-text(\"All\")').first() to be visible\u001b[22m\n\n    at HomePage.safeClick (/Users/ranalqur/multibank-automation/src/pages/BasePage.ts:50:19)\n    at HomePage.clickAllTab (/Users/ranalqur/multibank-automation/src/pages/Homepage.ts:121:16)\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:114:22\n    at /Users/ranalqur/multibank-automation/src/tests/trading.spec.ts:113:16",
+                            "location": {
+                              "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                              "column": 19,
+                              "line": 50
+                            },
+                            "snippet": "   at ../pages/BasePage.ts:50\n\n  48 |    */\n  49 |   async safeClick(locator: Locator): Promise<void> {\n> 50 |     await locator.waitFor({ state: 'visible' });\n     |                   ^\n  51 |     await locator.click();\n  52 |   }\n  53 |"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:27:24.857Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-8d5fc-ween-Favorites-and-All-tabs-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-8d5fc-ween-Favorites-and-All-tabs-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-8d5fc-ween-Favorites-and-All-tabs-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ranalqur/multibank-automation/test-results/trading-Trading-Functional-8d5fc-ween-Favorites-and-All-tabs-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ranalqur/multibank-automation/src/pages/BasePage.ts",
+                        "column": 19,
+                        "line": 50
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97169f34212a27925e-9ab80f53e1d4e301d823",
+              "file": "trading.spec.ts",
+              "line": 112,
+              "column": 7
+            },
+            {
+              "title": "should display Market News section",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 19,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 4256,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Verify Market News section is visible",
+                          "duration": 42
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:27:25.606Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fa97169f34212a27925e-488262c6356ce16b0c9c",
+              "file": "trading.spec.ts",
+              "line": 134,
+              "column": 7
+            },
+            {
+              "title": "should have trading pairs table headers in correct order",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 16,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4608,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Get table headers and verify structure",
+                          "duration": 50
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:27:27.157Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fa97169f34212a27925e-0f80b1edbcf53d4f6cf3",
+              "file": "trading.spec.ts",
+              "line": 141,
+              "column": 7
+            },
+            {
+              "title": "should maintain spot trading section visibility across different viewport sizes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 19,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 7249,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Test on desktop viewport (1920x1080)",
+                          "duration": 1752
+                        },
+                        {
+                          "title": "Test on tablet viewport (768x1024)",
+                          "duration": 1890
+                        }
+                      ],
+                      "startTime": "2025-12-09T11:27:30.019Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fa97169f34212a27925e-da35ecce26b78d88029d",
+              "file": "trading.spec.ts",
+              "line": 160,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-12-09T11:26:17.821Z",
+    "duration": 87398.024,
+    "expected": 16,
+    "skipped": 0,
+    "unexpected": 18,
+    "flaky": 0
+  }
+}

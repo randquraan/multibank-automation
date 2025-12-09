@@ -1,0 +1,40 @@
+{
+  "mainMenu": {
+    "items": [
+      "Dashboard",
+      "Markets",
+      "Trade",
+      "Features",
+      "About Us",
+      "Support"
+    ],
+    "description": "Main navigation menu items that should be visible on all pages"
+  },
+  "tradeDropdown": {
+    "items": [
+      "Spot",
+      "Convert",
+      "Instant Buy"
+    ],
+    "description": "Trade dropdown menu items"
+  },
+  "featuresDropdown": {
+    "description": "Features dropdown menu items",
+    "items": []
+  },
+  "aboutUsDropdown": {
+    "items": [
+      "Why MultiBank"
+    ],
+    "description": "About Us dropdown menu items"
+  },
+  "supportDropdown": {
+    "description": "Support dropdown menu items",
+    "items": []
+  },
+  "urls": {
+    "home": "/",
+    "markets": "/markets",
+    "dashboard": "/"
+  }
+}

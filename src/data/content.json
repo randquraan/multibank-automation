@@ -1,0 +1,70 @@
+{
+  "downloadSection": {
+    "heading": "Trade on the Go",
+    "subheading": "Download MultiBank.io App",
+    "description": "Stay updated on recent prices using the mobile app",
+    "appStoreLink": "apps.apple.com",
+    "googlePlayLink": "play.google.com",
+    "platforms": ["iOS", "Android"]
+  },
+  "marketingBanners": {
+    "minCount": 3,
+    "description": "Marketing banners should appear at the bottom of the page",
+    "expectedBanners": [
+      {
+        "type": "instant-buy",
+        "text": "Use Instant Buy to get your first Crypto with your card"
+      },
+      {
+        "type": "deposit",
+        "text": "Deposit using Card or Wire Transfer"
+      },
+      {
+        "type": "support",
+        "text": "Contact our 24/7 Customer Support for any inquiries"
+      }
+    ]
+  },
+  "whyMultiBank": {
+    "pageUrl": "/about-us/why-multibank",
+    "expectedComponents": [
+      {
+        "section": "Hero Section",
+        "description": "Main heading and value proposition"
+      },
+      {
+        "section": "Key Features",
+        "description": "Core benefits and features of MultiBank"
+      },
+      {
+        "section": "Trust Indicators",
+        "description": "Regulatory compliance and security features"
+      }
+    ],
+    "expectedTexts": [
+      "Why MultiBank",
+      "Trusted",
+      "Secure",
+      "Regulated"
+    ]
+  },
+  "marketNews": {
+    "heading": "Market News",
+    "minArticles": 5,
+    "description": "Latest crypto and market news articles"
+  },
+  "footer": {
+    "sections": [
+      "About",
+      "Products",
+      "Support",
+      "Legal"
+    ],
+    "socialMedia": [
+      "Twitter",
+      "Facebook",
+      "LinkedIn",
+      "Telegram"
+    ]
+  }
+}

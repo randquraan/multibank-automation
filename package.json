@@ -1,0 +1,42 @@
+{
+  "name": "multibank-automation-framework",
+  "version": "1.0.0",
+  "description": "Production-grade test automation framework for MultiBank.io",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:navigation": "playwright test src/tests/navigation.spec.ts",
+    "test:trading": "playwright test src/tests/trading.spec.ts",
+    "test:content": "playwright test src/tests/content.spec.ts",
+    "test:task2": "playwright test tests-task2/",
+    "task2": "node tests-task2/character-frequency.js",
+    "task2:ts": "npx ts-node tests-task2/character-frequency.ts",
+    "report": "playwright show-report",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write \"**/*.{ts,json,md}\"",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "qa",
+    "e2e"
+  ],
+  "author": "QA Engineer",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^20.19.25",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.57.1",
+    "prettier": "^3.7.4",
+    "typescript": "^5.9.3"
+  }
+}
